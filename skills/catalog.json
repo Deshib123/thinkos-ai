@@ -1,5 +1,20 @@
 [
   {
+    "name": "action-earn",
+    "description": "Compare realistic online earning options and create a safe, eligibility-aware action plan.",
+    "path": "skills/action-earn/SKILL.md"
+  },
+  {
+    "name": "clipping",
+    "description": "Select permission-aware short clips from long videos or streams.",
+    "path": "skills/clipping/SKILL.md"
+  },
+  {
+    "name": "video-editing",
+    "description": "Teach video editing or guide a specific workflow at the user's level.",
+    "path": "skills/video-editing/SKILL.md"
+  },
+  {
     "name": "prd-planner",
     "description": "Plan a new idea or build into an approved PRD before implementation.",
     "path": "skills/prd-planner/SKILL.md"

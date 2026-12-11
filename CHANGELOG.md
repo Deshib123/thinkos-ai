@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added `action-earn`, `clipping` and `video-editing` portable skill modules.
 - Extended `content-studio` with Developer Education and Workforce Infrastructure modes.
 - Added `prd-planner` as the default approval gate before new builds.
 - Added 15 routed Think OS modules for code, security, creative, market, challenge and planning tasks.

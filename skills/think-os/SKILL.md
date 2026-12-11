@@ -60,6 +60,10 @@ Do not force consensus, use majority voting or expose private chain-of-thought.
 | Challenge an idea, claim or plan adversarially | `devils-advocate` | CHALLENGER |
 | Break work into tasks, owners or schedules | `task-manager` | SHARK |
 | Improve a prompt, instruction or agent brief | `prompt-engineer` | SHARK |
+| Build an online-earning action plan or take earning steps | `action-earn` | STRATEGIST |
+| Learn about online income pathways and eligibility | `online-income-guidance` | STRATEGIST |
+| Turn permitted long-form video into short clips | `clipping` | CREATOR |
+| Learn video editing or edit a specific video | `video-editing` | CREATOR |
 
 Load only modules that materially help the task. Normally load 1 to 3; do not load unrelated modules.
 

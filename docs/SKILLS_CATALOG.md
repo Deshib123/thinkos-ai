@@ -4,6 +4,9 @@ Skills are focused, reusable procedures. They are not standalone models and do n
 
 | Skill | Primary agent | Use for |
 |---|---|---|
+| `action-earn` | `STRATEGIST` | Realistic online earning options and safe action planning |
+| `clipping` | `CREATOR` | Permission-aware short clips from long videos |
+| `video-editing` | `CREATOR` | Level-appropriate editing education and workflows |
 | `prd-planner` | `SHARK` | Approval-ready PRD before implementation of a new idea |
 | `code-review` | `ARCHITECT` | Diff and implementation defect review |
 | `debugger` | `ARCHITECT` | Reproducible failure diagnosis |
