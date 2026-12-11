@@ -9,7 +9,7 @@
 [![GitHub Release](https://img.shields.io/badge/release-v0.1.0-2563eb?style=for-the-badge&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/releases)
 [![License](https://img.shields.io/badge/license-Apache_2.0-16a34a?style=for-the-badge&labelColor=111827)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10+-2563eb?style=for-the-badge&labelColor=111827)](https://www.python.org/)
-[![Skills](https://img.shields.io/badge/skills-22-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
+[![Skills](https://img.shields.io/badge/skills-23-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
 [![Agents](https://img.shields.io/badge/agents-7-a855f7?style=for-the-badge&labelColor=111827)](agents/)
 
 <br/>
@@ -112,7 +112,7 @@ THINKOS uses concise structured findings and the [Evidence-Based Disagreement Pr
 
 ## Skills Library
 
-THINKOS includes **22 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
+THINKOS includes **23 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
 
 <details>
 <summary><strong>Expand the complete skill catalog</strong></summary>
@@ -123,7 +123,7 @@ THINKOS includes **22 portable skills** spanning software engineering, business 
 | **Growth** | [Customer Acquisition](skills/customer-acquisition-and-marketing/SKILL.md) · [Influencer Marketing](skills/influencer-and-creator-marketing/SKILL.md) · [Direct Response](skills/direct-response-and-infomercial-marketing/SKILL.md) |
 | **Creator** | [YouTube Channel Launch](skills/youtube-channel-launch-and-shorts/SKILL.md) · [YouTube Monetization](skills/youtube-monetization-and-adsense/SKILL.md) · [Facebook Monetization](skills/facebook-creator-monetization/SKILL.md) · [Thumbnail & Visual Storytelling](skills/youtube-thumbnail-and-visual-storytelling/SKILL.md) · [Creator Portrait](skills/professional-creator-portrait/SKILL.md) · [Photo to Cartoon](skills/photo-to-cartoon-and-illustration/SKILL.md) |
 | **Technology** | [Software Architecture](skills/software-architecture-and-debugging/SKILL.md) · [UI/UX & Design Systems](skills/ui-ux-and-design-system/SKILL.md) · [Security & Privacy](skills/security-and-privacy-review/SKILL.md) · [Project Planning](skills/project-planning-and-execution/SKILL.md) |
-| **Quality** | [Research & Source Verification](skills/research-and-source-verification/SKILL.md) · [Evidence-Based Disagreement](skills/evidence-based-disagreement/SKILL.md) |
+| **Quality** | [Research & Source Verification](skills/research-and-source-verification/SKILL.md) · [Evidence-Based Disagreement](skills/evidence-based-disagreement/SKILL.md) · [Think OS](skills/think-os/SKILL.md) |
 | **Guidance** | [Universal Step-by-Step](skills/universal-step-by-step-guidance/SKILL.md) · [Online Income Guidance](skills/online-income-guidance/SKILL.md) |
 
 </details>
@@ -203,7 +203,7 @@ tests run and their results. GUARDIAN should review security and privacy implica
 ```text
 thinkos/
 ├── agents/          # Seven agent prompts and metadata
-├── skills/          # 22 portable Agent Skills
+├── skills/          # 23 portable Agent Skills
 ├── docs/            # Architecture, protocols, and platform guidance
 ├── schemas/         # Structured finding and disagreement schemas
 ├── examples/        # Practical task and disagreement examples

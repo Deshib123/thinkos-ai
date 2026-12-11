@@ -1,5 +1,10 @@
 [
   {
+    "name": "think-os",
+    "description": "Run a bold, concise multi-agent decision process for substantial ideas, problems, plans and how-to questions.",
+    "path": "skills/think-os/SKILL.md"
+  },
+  {
     "name": "universal-step-by-step-guidance",
     "description": "Create complete, beginner-friendly, verified step-by-step guides for practical goals, with prerequisites, costs, checkpoints and troubleshooting.",
     "path": "skills/universal-step-by-step-guidance/SKILL.md"

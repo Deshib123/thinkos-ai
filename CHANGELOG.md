@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added the `think-os` portable skill for concise, bold multi-perspective decision making.
 - Strengthened repository validation for catalog/skill, schema, example and agent metadata consistency.
 - Fixed empty skill instruction headings in three skill files.
 - Added structural tests for catalog drift, JSON validity and agent metadata.

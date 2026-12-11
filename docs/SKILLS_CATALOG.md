@@ -21,6 +21,7 @@ Skills are focused, reusable procedures. They are not standalone models and do n
 | `security-and-privacy-review` | `GUARDIAN` | Threat-aware security, privacy and release checks |
 | `software-architecture-and-debugging` | `ARCHITECT` | Repository-aware engineering, diagnosis and implementation |
 | `startup-validation` | `STRATEGIST` | Evidence-led validation before investing heavily |
+| `think-os` | `SHARK` | Bold, concise multi-perspective decisions for substantial ideas, problems and how-to questions |
 | `ui-ux-and-design-system` | `CREATOR` | Usable, accessible interface and consistent design systems |
 | `universal-step-by-step-guidance` | `SHARK` | Complete beginner-friendly procedural guidance |
 | `youtube-channel-launch-and-shorts` | `CREATOR` | Channel setup, audience strategy and original short-form production |
