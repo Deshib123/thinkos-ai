@@ -16,7 +16,7 @@ Source video or transcript, target platform, audience, required format and proof
 
 ## Steps
 1. Confirm the user owns the footage or has permission and check campaign/platform rules.
-2. Find candidate moments with a strong hook, clear context and payoff.
+2. Find candidate moments with a strong hook, enough background for a standalone clip and a payoff.
 3. Score each for hook strength, standalone clarity and ending.
 4. Plan 15-60 second, 9:16 cuts with a hook in the first 2 seconds and readable captions; adapt length to current platform rules.
 5. Draft a title, caption and relevant tags without changing the speaker's meaning.
