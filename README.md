@@ -9,7 +9,7 @@
 [![GitHub Release](https://img.shields.io/badge/release-v0.1.0-2563eb?style=for-the-badge&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/releases)
 [![License](https://img.shields.io/badge/license-Apache_2.0-16a34a?style=for-the-badge&labelColor=111827)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10+-2563eb?style=for-the-badge&labelColor=111827)](https://www.python.org/)
-[![Skills](https://img.shields.io/badge/skills-23-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
+[![Skills](https://img.shields.io/badge/skills-38-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
 [![Agents](https://img.shields.io/badge/agents-7-a855f7?style=for-the-badge&labelColor=111827)](agents/)
 
 <br/>
@@ -112,7 +112,7 @@ THINKOS uses concise structured findings and the [Evidence-Based Disagreement Pr
 
 ## Skills Library
 
-THINKOS includes **23 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
+THINKOS includes **38 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
 
 <details>
 <summary><strong>Expand the complete skill catalog</strong></summary>
@@ -203,7 +203,7 @@ tests run and their results. GUARDIAN should review security and privacy implica
 ```text
 thinkos/
 ├── agents/          # Seven agent prompts and metadata
-├── skills/          # 23 portable Agent Skills
+├── skills/          # 38 portable Agent Skills
 ├── docs/            # Architecture, protocols, and platform guidance
 ├── schemas/         # Structured finding and disagreement schemas
 ├── examples/        # Practical task and disagreement examples

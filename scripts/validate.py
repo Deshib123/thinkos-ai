@@ -11,6 +11,13 @@ skill_paths = sorted((ROOT / "skills").glob("*/SKILL.md"))
 for path in skill_paths:
     count += 1
     text = path.read_text(encoding="utf-8")
+    if path.parent.name in {
+        "code-review", "debugger", "database-designer", "deploy-checklist",
+        "security-audit", "fact-check", "ui-ux-design", "content-studio",
+        "brand-builder", "market-research", "money-planner", "launch-planner",
+        "devils-advocate", "task-manager", "prompt-engineer",
+    } and len(text.splitlines()) >= 60:
+        errors.append(f"{path}: Think OS module exceeds 59 lines")
     if not text.startswith("---\n"):
         errors.append(f"{path}: missing YAML frontmatter")
         continue

@@ -4,6 +4,21 @@ Skills are focused, reusable procedures. They are not standalone models and do n
 
 | Skill | Primary agent | Use for |
 |---|---|---|
+| `code-review` | `ARCHITECT` | Diff and implementation defect review |
+| `debugger` | `ARCHITECT` | Reproducible failure diagnosis |
+| `database-designer` | `ARCHITECT` | Schemas, relationships, constraints and migrations |
+| `deploy-checklist` | `GUARDIAN` | Release, rollout and rollback checks |
+| `security-audit` | `GUARDIAN` | Owned or authorized security review |
+| `fact-check` | `GUARDIAN` | Claim, source and freshness verification |
+| `ui-ux-design` | `CREATOR` | Interface usability, accessibility and hierarchy |
+| `content-studio` | `CREATOR` | Audience-specific written or visual content |
+| `brand-builder` | `CREATOR` | Positioning, naming, voice and visual identity |
+| `market-research` | `STRATEGIST` | Demand, competitors, substitutes and pricing |
+| `money-planner` | `STRATEGIST` | Budgets, forecasts, margins and affordability |
+| `launch-planner` | `STRATEGIST` | Launch milestones, channels and go/no-go checks |
+| `devils-advocate` | `CHALLENGER` | Adversarial claim and failure-mode review |
+| `task-manager` | `SHARK` | Tasks, dependencies, owners and schedules |
+| `prompt-engineer` | `SHARK` | Prompt and agent instruction improvement |
 | `business-financial-modeling` | `STRATEGIST` | Startup budget, operating model, unit economics and break-even |
 | `business-opportunity-discovery` | `STRATEGIST` | Opportunity discovery and fit-based shortlisting |
 | `customer-acquisition-and-marketing` | `STRATEGIST` | Practical acquisition, conversion and retention planning |

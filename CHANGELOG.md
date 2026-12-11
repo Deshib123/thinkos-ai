@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Added 15 routed Think OS modules for code, security, creative, market, challenge and planning tasks.
+- Added `/quick`, `/deep` and `/debate` Think OS commands.
 - Added the `think-os` portable skill for concise, bold multi-perspective decision making.
 - Strengthened repository validation for catalog/skill, schema, example and agent metadata consistency.
 - Fixed empty skill instruction headings in three skill files.

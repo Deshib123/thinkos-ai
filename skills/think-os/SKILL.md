@@ -31,13 +31,42 @@ Within the complete THINKOS framework, SENTINEL remains the independent gate for
 ## Process
 
 1. SHARK states the real goal and gives each specialist a bounded question.
-2. ARCHITECT, CREATOR and STRATEGIST propose independent approaches.
-3. CHALLENGER attacks the proposals. Their owners defend or revise them.
-4. GUARDIAN verifies the survivors and removes fabricated or unsupported claims.
-5. For consequential decisions, SENTINEL independently evaluates the surviving proposal.
-6. SHARK selects one recommendation. Send weak work back for one focused pass only.
+2. SHARK routes only the modules that match the request, normally 1 to 3.
+3. ARCHITECT, CREATOR and STRATEGIST propose independent approaches.
+4. CHALLENGER attacks the proposals. Their owners defend or revise them.
+5. GUARDIAN verifies the survivors and removes fabricated or unsupported claims.
+6. For consequential decisions, SENTINEL independently evaluates the surviving proposal.
+7. SHARK selects one recommendation. Send weak work back for one focused pass only.
 
 Do not force consensus, use majority voting or expose private chain-of-thought.
+
+## Module routing
+
+| User need | Module | Lead agent |
+|---|---|---|
+| Review a diff or identify code defects | `code-review` | ARCHITECT |
+| Find why code crashes or behaves incorrectly | `debugger` | ARCHITECT |
+| Design tables, indexes, migrations or relationships | `database-designer` | ARCHITECT |
+| Prepare a release or deployment verification | `deploy-checklist` | GUARDIAN |
+| Audit an owned or authorized system | `security-audit` | GUARDIAN |
+| Verify a fact, source or important claim | `fact-check` | GUARDIAN |
+| Design or improve a usable interface | `ui-ux-design` | CREATOR |
+| Create, edit or plan written or visual content | `content-studio` | CREATOR |
+| Build an identity, positioning or visual brand | `brand-builder` | CREATOR |
+| Research a market, demand or competitors | `market-research` | STRATEGIST |
+| Budget, price, forecast or measure affordability | `money-planner` | STRATEGIST |
+| Plan a launch sequence, channels or milestones | `launch-planner` | STRATEGIST |
+| Challenge an idea, claim or plan adversarially | `devils-advocate` | CHALLENGER |
+| Break work into tasks, owners or schedules | `task-manager` | SHARK |
+| Improve a prompt, instruction or agent brief | `prompt-engineer` | SHARK |
+
+Load only modules that materially help the task. Normally load 1 to 3; do not load unrelated modules.
+
+## Commands
+
+- `/quick` - SHARK-only response. Use `task-manager` or `prompt-engineer` only when the request actually needs them.
+- `/deep` - Ask all seven agents to examine the request and load relevant modules. Do not automatically load all 15 modules.
+- `/debate` - Show the specialist discussion and disagreement summary after the verdict, not private chain-of-thought.
 
 ## Required output
 

@@ -1,5 +1,80 @@
 [
   {
+    "name": "code-review",
+    "description": "Review supplied code or diffs for defects, maintainability and test gaps.",
+    "path": "skills/code-review/SKILL.md"
+  },
+  {
+    "name": "debugger",
+    "description": "Diagnose reproducible code failures and propose minimal evidence-based fixes.",
+    "path": "skills/debugger/SKILL.md"
+  },
+  {
+    "name": "database-designer",
+    "description": "Design schemas, relationships, constraints, indexes and migrations.",
+    "path": "skills/database-designer/SKILL.md"
+  },
+  {
+    "name": "deploy-checklist",
+    "description": "Create testable pre-release, deployment, rollback and post-release checks.",
+    "path": "skills/deploy-checklist/SKILL.md"
+  },
+  {
+    "name": "security-audit",
+    "description": "Audit owned or authorized systems for concrete security risks.",
+    "path": "skills/security-audit/SKILL.md"
+  },
+  {
+    "name": "fact-check",
+    "description": "Verify claims, sources, dates and evidence status.",
+    "path": "skills/fact-check/SKILL.md"
+  },
+  {
+    "name": "ui-ux-design",
+    "description": "Improve interface usability, accessibility, hierarchy and interaction direction.",
+    "path": "skills/ui-ux-design/SKILL.md"
+  },
+  {
+    "name": "content-studio",
+    "description": "Plan or improve written and visual content for a specific audience.",
+    "path": "skills/content-studio/SKILL.md"
+  },
+  {
+    "name": "brand-builder",
+    "description": "Create coherent brand positioning, naming, voice and visual direction.",
+    "path": "skills/brand-builder/SKILL.md"
+  },
+  {
+    "name": "market-research",
+    "description": "Research demand, competitors, substitutes, pricing and evidence gaps.",
+    "path": "skills/market-research/SKILL.md"
+  },
+  {
+    "name": "money-planner",
+    "description": "Estimate costs, prices, margins and cash needs with explicit assumptions.",
+    "path": "skills/money-planner/SKILL.md"
+  },
+  {
+    "name": "launch-planner",
+    "description": "Plan staged launches with milestones, channels, dependencies and checks.",
+    "path": "skills/launch-planner/SKILL.md"
+  },
+  {
+    "name": "devils-advocate",
+    "description": "Challenge ideas or plans to expose weak assumptions and failure modes.",
+    "path": "skills/devils-advocate/SKILL.md"
+  },
+  {
+    "name": "task-manager",
+    "description": "Convert goals into prioritized tasks, dependencies, owners and acceptance checks.",
+    "path": "skills/task-manager/SKILL.md"
+  },
+  {
+    "name": "prompt-engineer",
+    "description": "Improve prompts and agent briefs for clarity, control and testability.",
+    "path": "skills/prompt-engineer/SKILL.md"
+  },
+  {
     "name": "think-os",
     "description": "Run a bold, concise multi-agent decision process for substantial ideas, problems, plans and how-to questions.",
     "path": "skills/think-os/SKILL.md"

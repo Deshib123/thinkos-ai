@@ -61,6 +61,58 @@ class RepositoryTests(unittest.TestCase):
             self.assertRegex(yaml_text, r"(?m)^id:\s*" + re.escape(agent) + r"\s*$")
             self.assertRegex(yaml_text, r"(?m)^prompt:\s*PROMPT\.md\s*$")
 
+    def test_think_os_modules_and_routing(self):
+        modules = {
+            "code-review": "ARCHITECT",
+            "debugger": "ARCHITECT",
+            "database-designer": "ARCHITECT",
+            "deploy-checklist": "GUARDIAN",
+            "security-audit": "GUARDIAN",
+            "fact-check": "GUARDIAN",
+            "ui-ux-design": "CREATOR",
+            "content-studio": "CREATOR",
+            "brand-builder": "CREATOR",
+            "market-research": "STRATEGIST",
+            "money-planner": "STRATEGIST",
+            "launch-planner": "STRATEGIST",
+            "devils-advocate": "CHALLENGER",
+            "task-manager": "SHARK",
+            "prompt-engineer": "SHARK",
+        }
+        for module, agent in modules.items():
+            with self.subTest(module=module):
+                path = ROOT / "skills" / module / "SKILL.md"
+                self.assertTrue(path.is_file())
+                text = path.read_text(encoding="utf-8")
+                self.assertLess(len(text.splitlines()), 60)
+                for section in ("When to use", "Inputs needed", "Steps", "Output format", "Quality checks"):
+                    self.assertIn(f"## {section}", text)
+
+        think_os = (ROOT / "skills/think-os/SKILL.md").read_text(encoding="utf-8")
+        for module in modules:
+            self.assertIn(f"`{module}`", think_os)
+        self.assertIn("/quick", think_os)
+        self.assertIn("/deep", think_os)
+        self.assertIn("/debate", think_os)
+
+    def test_think_os_five_sample_routes(self):
+        routes = {
+            "Review this pull request diff": ("code-review", "ARCHITECT"),
+            "My login request crashes in production": ("debugger", "ARCHITECT"),
+            "Audit the authorization on this system I own": ("security-audit", "GUARDIAN"),
+            "Create a launch budget and break-even plan": ("money-planner", "STRATEGIST"),
+            "Improve this agent prompt": ("prompt-engineer", "SHARK"),
+        }
+        skill_text = (ROOT / "skills/think-os/SKILL.md").read_text(encoding="utf-8")
+        for request, (module, agent) in routes.items():
+            with self.subTest(request=request):
+                route_row = next(
+                    (line for line in skill_text.splitlines()
+                     if f"`{module}`" in line and f"| {agent} |" in line),
+                    None,
+                )
+                self.assertIsNotNone(route_row, request)
+
 
 if __name__ == "__main__":
     unittest.main()
