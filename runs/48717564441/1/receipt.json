@@ -1,0 +1,13 @@
+{
+  "run_id": 48717564441,
+  "run_attempt": 1,
+  "head_sha": "873aa5ad268b72eaa94ab9aca40051443dea7fde",
+  "artifact_id": 16487569882,
+  "run_url": "https://github.com/Deshib123/thinkos-ai/actions/runs/48717564441",
+  "report_url": "https://deshib123.github.io/thinkos-ai/runs/48717564441/1/",
+  "overall_status": "passed",
+  "ci_conclusion": "success",
+  "event": "push",
+  "trusted_evaluator_sha": "108fab86c5c0a8e1548289c036f0977a8c934bf3",
+  "image": "ghcr.io/nvidia/skillevaluator-tier1@sha256:8dc128ce8c6b1159115ad11ff6144253ab538227ce4f904c54a00c4bce15dc13"
+}
