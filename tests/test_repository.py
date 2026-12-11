@@ -78,6 +78,7 @@ class RepositoryTests(unittest.TestCase):
             "devils-advocate": "CHALLENGER",
             "task-manager": "SHARK",
             "prompt-engineer": "SHARK",
+            "prd-planner": "SHARK",
         }
         for module, agent in modules.items():
             with self.subTest(module=module):
@@ -112,6 +113,25 @@ class RepositoryTests(unittest.TestCase):
                     None,
                 )
                 self.assertIsNotNone(route_row, request)
+
+    def test_content_studio_modes_and_prd_gate(self):
+        content = (ROOT / "skills/content-studio/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("Developer Education mode", content)
+        self.assertIn("Workforce Infrastructure mode", content)
+        self.assertIn("hiring-pipeline", content)
+        self.assertLess(len(content.splitlines()), 60)
+
+        prd = (ROOT / "skills/prd-planner/SKILL.md").read_text(encoding="utf-8")
+        think_os = (ROOT / "skills/think-os/SKILL.md").read_text(encoding="utf-8")
+        self.assertLess(len(prd.splitlines()), 60)
+        for required in (
+            "Problem", "Scope", "User flows", "Design direction",
+            "Security", "Business model", "Milestones", "Success metrics",
+            "open questions",
+        ):
+            self.assertIn(required.lower(), prd.lower())
+        self.assertIn("explicit approval", think_os.lower())
+        self.assertIn("small fixes", think_os.lower())
 
 
 if __name__ == "__main__":

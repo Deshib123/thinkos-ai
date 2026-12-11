@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Extended `content-studio` with Developer Education and Workforce Infrastructure modes.
+- Added `prd-planner` as the default approval gate before new builds.
 - Added 15 routed Think OS modules for code, security, creative, market, challenge and planning tasks.
 - Added `/quick`, `/deep` and `/debate` Think OS commands.
 - Added the `think-os` portable skill for concise, bold multi-perspective decision making.

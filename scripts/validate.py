@@ -18,6 +18,8 @@ for path in skill_paths:
         "devils-advocate", "task-manager", "prompt-engineer",
     } and len(text.splitlines()) >= 60:
         errors.append(f"{path}: Think OS module exceeds 59 lines")
+    if path.parent.name in {"content-studio", "prd-planner"} and len(text.splitlines()) >= 60:
+        errors.append(f"{path}: Think OS module exceeds 59 lines")
     if not text.startswith("---\n"):
         errors.append(f"{path}: missing YAML frontmatter")
         continue

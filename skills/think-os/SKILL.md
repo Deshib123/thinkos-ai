@@ -44,6 +44,7 @@ Do not force consensus, use majority voting or expose private chain-of-thought.
 
 | User need | Module | Lead agent |
 |---|---|---|
+| Plan a new product or feature before implementation | `prd-planner` | SHARK |
 | Review a diff or identify code defects | `code-review` | ARCHITECT |
 | Find why code crashes or behaves incorrectly | `debugger` | ARCHITECT |
 | Design tables, indexes, migrations or relationships | `database-designer` | ARCHITECT |
@@ -61,6 +62,22 @@ Do not force consensus, use majority voting or expose private chain-of-thought.
 | Improve a prompt, instruction or agent brief | `prompt-engineer` | SHARK |
 
 Load only modules that materially help the task. Normally load 1 to 3; do not load unrelated modules.
+
+## PRD default
+
+For any new idea or build, load `prd-planner` before writing code. Small fixes and simple questions skip it.
+
+If plan-changing answers are missing, ask up to 3 questions. Otherwise state assumptions and continue.
+
+The PRD process is:
+1. ARCHITECT drafts technical feasibility and requirements.
+2. CREATOR drafts design direction and user experience.
+3. STRATEGIST drafts business model and launch plan.
+4. CHALLENGER attacks scope, assumptions and failure modes.
+5. GUARDIAN verifies security, privacy, evidence and risks.
+6. SHARK finalizes one concise PRD.
+
+Wait for explicit approval of the PRD before writing code or changing the implementation.
 
 ## Commands
 

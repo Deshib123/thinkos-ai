@@ -4,6 +4,7 @@ Skills are focused, reusable procedures. They are not standalone models and do n
 
 | Skill | Primary agent | Use for |
 |---|---|---|
+| `prd-planner` | `SHARK` | Approval-ready PRD before implementation of a new idea |
 | `code-review` | `ARCHITECT` | Diff and implementation defect review |
 | `debugger` | `ARCHITECT` | Reproducible failure diagnosis |
 | `database-designer` | `ARCHITECT` | Schemas, relationships, constraints and migrations |

@@ -1,5 +1,10 @@
 [
   {
+    "name": "prd-planner",
+    "description": "Plan a new idea or build into an approved PRD before implementation.",
+    "path": "skills/prd-planner/SKILL.md"
+  },
+  {
     "name": "code-review",
     "description": "Review supplied code or diffs for defects, maintainability and test gaps.",
     "path": "skills/code-review/SKILL.md"
