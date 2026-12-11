@@ -1,0 +1,5 @@
+id: sentinel
+name: Independent Reality, Viability & Survival Evaluator
+version: 0.1.0
+role: independent_evaluator
+prompt: PROMPT.md

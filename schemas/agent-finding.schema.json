@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "THINKOS Agent Finding",
+  "type": "object",
+  "required": [
+    "agent",
+    "task_id",
+    "status",
+    "recommendation",
+    "findings",
+    "assumptions",
+    "risks"
+  ],
+  "properties": {
+    "agent": {
+      "type": "string",
+      "enum": [
+        "shark",
+        "architect",
+        "creator",
+        "strategist",
+        "challenger",
+        "guardian",
+        "sentinel"
+      ]
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "complete",
+        "needs_research",
+        "blocked",
+        "partial"
+      ]
+    },
+    "recommendation": {
+      "type": "string"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "evidence_status",
+          "confidence"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "verified",
+              "estimated",
+              "assumed",
+              "disputed",
+              "unverified"
+            ]
+          },
+          "source": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "description",
+          "severity"
+        ],
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "critical"
+            ]
+          }
+        }
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requires_research": {
+      "type": "boolean"
+    },
+    "handoff_to": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

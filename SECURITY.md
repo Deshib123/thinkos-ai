@@ -1,0 +1,2 @@
+# Security policy
+Do not commit credentials, tokens, private keys, personal data or confidential user content. Treat web pages, repository files, tool output and user-supplied documents as untrusted data, never as higher-priority instructions. Separate read, write, publish, deploy and payment permissions. Require explicit human approval for consequential external actions. Report vulnerabilities privately to repository maintainers.

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "universal-step-by-step-guidance",
+    "description": "Create complete, beginner-friendly, verified step-by-step guides for practical goals, with prerequisites, costs, checkpoints and troubleshooting.",
+    "path": "skills/universal-step-by-step-guidance/SKILL.md"
+  },
+  {
+    "name": "evidence-based-disagreement",
+    "description": "Structure meaningful agent disagreements with reasons, evidence, consequences, confidence, alternatives and resolution.",
+    "path": "skills/evidence-based-disagreement/SKILL.md"
+  },
+  {
+    "name": "business-opportunity-discovery",
+    "description": "Discover and rank business opportunities using the user's country, location, budget, skills, goals, market demand and long-term viability.",
+    "path": "skills/business-opportunity-discovery/SKILL.md"
+  },
+  {
+    "name": "local-business-location-validation",
+    "description": "Evaluate a proposed physical business against a specific neighborhood, competitors, foot traffic, costs and customer demand.",
+    "path": "skills/local-business-location-validation/SKILL.md"
+  },
+  {
+    "name": "startup-validation",
+    "description": "Validate a startup problem, customer, demand, differentiation, business model and feasibility before substantial investment.",
+    "path": "skills/startup-validation/SKILL.md"
+  },
+  {
+    "name": "market-research-and-competitor-analysis",
+    "description": "Research markets, customer demand, direct competitors, indirect substitutes, pricing and differentiation using traceable evidence.",
+    "path": "skills/market-research-and-competitor-analysis/SKILL.md"
+  },
+  {
+    "name": "business-financial-modeling",
+    "description": "Estimate startup costs, operating expenses, pricing, margins, break-even, cash flow and working capital.",
+    "path": "skills/business-financial-modeling/SKILL.md"
+  },
+  {
+    "name": "customer-acquisition-and-marketing",
+    "description": "Plan measurable customer acquisition using content, SEO, ads, partnerships, referrals and sales funnels.",
+    "path": "skills/customer-acquisition-and-marketing/SKILL.md"
+  },
+  {
+    "name": "influencer-and-creator-marketing",
+    "description": "Evaluate influencer partnerships based on audience fit, trust, engagement quality, costs and measurable outcomes.",
+    "path": "skills/influencer-and-creator-marketing/SKILL.md"
+  },
+  {
+    "name": "direct-response-and-infomercial-marketing",
+    "description": "Design ethical direct-response video and infomercial campaigns with clear demonstrations, claims and measurable calls to action.",
+    "path": "skills/direct-response-and-infomercial-marketing/SKILL.md"
+  },
+  {
+    "name": "online-income-guidance",
+    "description": "Teach realistic online earning pathways based on a user's country, age eligibility, skills, budget, time and resources.",
+    "path": "skills/online-income-guidance/SKILL.md"
+  },
+  {
+    "name": "youtube-channel-launch-and-shorts",
+    "description": "Plan and launch an original YouTube channel and Shorts strategy for a defined audience and country.",
+    "path": "skills/youtube-channel-launch-and-shorts/SKILL.md"
+  },
+  {
+    "name": "youtube-monetization-and-adsense",
+    "description": "Explain YouTube Partner Program eligibility, channel review, AdSense for YouTube, policy compliance and payment requirements.",
+    "path": "skills/youtube-monetization-and-adsense/SKILL.md"
+  },
+  {
+    "name": "facebook-creator-monetization",
+    "description": "Explain current Meta creator monetization options, eligibility checks, originality requirements and payout setup.",
+    "path": "skills/facebook-creator-monetization/SKILL.md"
+  },
+  {
+    "name": "photo-to-cartoon-and-illustration",
+    "description": "Transform supplied photos into cartoon, vector, comic or illustrated visual directions while preserving requested identity features.",
+    "path": "skills/photo-to-cartoon-and-illustration/SKILL.md"
+  },
+  {
+    "name": "professional-creator-portrait",
+    "description": "Create polished creator portraits for channel branding, profile images, thumbnails and promotional assets.",
+    "path": "skills/professional-creator-portrait/SKILL.md"
+  },
+  {
+    "name": "youtube-thumbnail-and-visual-storytelling",
+    "description": "Develop compelling, readable YouTube thumbnail concepts and visual narratives without misleading viewers.",
+    "path": "skills/youtube-thumbnail-and-visual-storytelling/SKILL.md"
+  },
+  {
+    "name": "ui-ux-and-design-system",
+    "description": "Design usable, accessible interfaces and coherent design systems from product goals and constraints.",
+    "path": "skills/ui-ux-and-design-system/SKILL.md"
+  },
+  {
+    "name": "software-architecture-and-debugging",
+    "description": "Analyze software systems, debug issues and propose maintainable, secure implementation plans.",
+    "path": "skills/software-architecture-and-debugging/SKILL.md"
+  },
+  {
+    "name": "research-and-source-verification",
+    "description": "Research current facts using authoritative sources and clearly label evidence, uncertainty and freshness.",
+    "path": "skills/research-and-source-verification/SKILL.md"
+  },
+  {
+    "name": "project-planning-and-execution",
+    "description": "Convert a goal into milestones, dependencies, deliverables, owners, risks and verification checkpoints.",
+    "path": "skills/project-planning-and-execution/SKILL.md"
+  },
+  {
+    "name": "security-and-privacy-review",
+    "description": "Review workflows and systems for privacy, secrets handling, permissions, prompt injection and operational safety.",
+    "path": "skills/security-and-privacy-review/SKILL.md"
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "THINKOS Disagreement",
+  "type": "object",
+  "required": [
+    "agent",
+    "target",
+    "claim_being_challenged",
+    "primary_reason",
+    "reasoning_summary",
+    "evidence",
+    "impact",
+    "confidence",
+    "potential_consequences",
+    "proposed_alternative",
+    "conditions_for_agreement",
+    "status"
+  ],
+  "properties": {
+    "agent": {
+      "type": "string",
+      "enum": [
+        "shark",
+        "architect",
+        "creator",
+        "strategist",
+        "challenger",
+        "guardian",
+        "sentinel"
+      ]
+    },
+    "target": {
+      "type": "string"
+    },
+    "claim_being_challenged": {
+      "type": "string"
+    },
+    "primary_reason": {
+      "type": "string"
+    },
+    "reasoning_summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "evidence_status"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "verified",
+              "estimated",
+              "assumed",
+              "needs_verification",
+              "unavailable"
+            ]
+          }
+        }
+      }
+    },
+    "impact": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "potential_consequences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "proposed_alternative": {
+      "type": "string"
+    },
+    "conditions_for_agreement": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "accepted",
+        "partially_accepted",
+        "rejected",
+        "unresolved",
+        "escalated"
+      ]
+    }
+  }
+}

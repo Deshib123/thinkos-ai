@@ -1,0 +1,11 @@
+# Release checklist
+- [ ] All seven agent prompts reviewed for role overlap and handoffs.
+- [ ] All skill frontmatter validates.
+- [ ] Platform paths checked against official docs with dates.
+- [ ] Installer dry-run and real install tested on supported OSes.
+- [ ] No secrets or private user data in repository.
+- [ ] Tests pass.
+- [ ] Examples clearly marked illustrative.
+- [ ] Benchmark methodology published before performance claims.
+- [ ] README states that this release is a prompt-and-skill kit, not an autonomous runtime.
+- [ ] Changelog and version updated.

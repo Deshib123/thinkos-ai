@@ -1,0 +1,1 @@
+Read [AGENTS.md](AGENTS.md) for repository-wide instructions. Use relevant portable skills from `skills/`; Claude Code project skills belong in `.claude/skills/` when installed. Do not assume a prompt-only setup provides independent multi-agent execution.

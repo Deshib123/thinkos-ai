@@ -1,0 +1,5 @@
+id: shark
+name: Chief Intelligence Officer & Orchestrator
+version: 0.1.0
+role: orchestrator
+prompt: PROMPT.md

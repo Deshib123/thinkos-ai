@@ -1,0 +1,1 @@
+Follow [AGENTS.md](../AGENTS.md). Use relevant skills from the portable catalog. Preserve the seven-agent architecture, evidence-based disagreement and honest capability claims. Run repository validation after edits.

@@ -1,0 +1,31 @@
+# THINKOS Skills Catalog
+
+Skills are focused, reusable procedures. They are not standalone models and do not grant tools or permissions. SHARK selects a skill when its activation criteria fit the user's goal. Each folder contains a canonical `SKILL.md` and a quick-reference `README.md`.
+
+| Skill | Primary agent | Use for |
+|---|---|---|
+| `business-financial-modeling` | `STRATEGIST` | Startup budget, operating model, unit economics and break-even |
+| `business-opportunity-discovery` | `STRATEGIST` | Opportunity discovery and fit-based shortlisting |
+| `customer-acquisition-and-marketing` | `STRATEGIST` | Practical acquisition, conversion and retention planning |
+| `direct-response-and-infomercial-marketing` | `STRATEGIST` | Offer-led messaging and measurable response campaigns |
+| `evidence-based-disagreement` | `CHALLENGER` | Structured objections and constructive resolution |
+| `facebook-creator-monetization` | `GUARDIAN` | Current Meta monetization availability and compliance |
+| `influencer-and-creator-marketing` | `STRATEGIST` | Creator partnerships, campaign design and measurement |
+| `local-business-location-validation` | `STRATEGIST` | Location-specific customer, competitor and operating feasibility |
+| `market-research-and-competitor-analysis` | `STRATEGIST` | Market structure, customer alternatives and competitor evidence |
+| `online-income-guidance` | `STRATEGIST` | Realistic, eligibility-aware online earning guidance |
+| `photo-to-cartoon-and-illustration` | `CREATOR` | Reference-aware photo stylization and illustration direction |
+| `professional-creator-portrait` | `CREATOR` | Professional portrait art direction and identity preservation |
+| `project-planning-and-execution` | `SHARK` | Milestones, dependencies, delivery and acceptance criteria |
+| `research-and-source-verification` | `GUARDIAN` | Source discovery, claim verification and uncertainty tracking |
+| `security-and-privacy-review` | `GUARDIAN` | Threat-aware security, privacy and release checks |
+| `software-architecture-and-debugging` | `ARCHITECT` | Repository-aware engineering, diagnosis and implementation |
+| `startup-validation` | `STRATEGIST` | Evidence-led validation before investing heavily |
+| `ui-ux-and-design-system` | `CREATOR` | Usable, accessible interface and consistent design systems |
+| `universal-step-by-step-guidance` | `SHARK` | Complete beginner-friendly procedural guidance |
+| `youtube-channel-launch-and-shorts` | `CREATOR` | Channel setup, audience strategy and original short-form production |
+| `youtube-monetization-and-adsense` | `GUARDIAN` | Current platform eligibility, originality, payments and policy verification |
+| `youtube-thumbnail-and-visual-storytelling` | `CREATOR` | Thumbnail concept, hierarchy, composition and story clarity |
+
+## Skill authoring standard
+Every skill should have valid YAML frontmatter (`name`, `description`, license and metadata), clear activation criteria, scope, intake, ordered workflow, evidence rules, output expectations, safety/limitations and a completion checklist. Keep the main file focused; move long references into adjacent files and link them from `SKILL.md`. Keep skill names and folder names identical.

@@ -1,0 +1,12 @@
+# Changelog
+
+## Unreleased
+- Strengthened repository validation for catalog/skill, schema, example and agent metadata consistency.
+- Fixed empty skill instruction headings in three skill files.
+- Added structural tests for catalog drift, JSON validity and agent metadata.
+
+## 0.1.0 — Foundation
+- Seven agent definitions and prompt contracts.
+- Portable Agent Skills catalog.
+- Evidence-based disagreement and SENTINEL evaluation protocols.
+- Platform setup guides, schemas, installer and validation script.

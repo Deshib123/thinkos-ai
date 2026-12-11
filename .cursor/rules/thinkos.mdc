@@ -1,0 +1,5 @@
+---
+description: THINKOS repository-wide engineering and agent rules
+alwaysApply: true
+---
+Follow the repository's AGENTS.md. Preserve the seven-agent architecture. SHARK owns final responses; SENTINEL independently evaluates high-impact decisions. Every material disagreement must include a claim, reason, evidence status, impact, confidence, alternative and conditions that would change the view. Never fabricate research, tests, benchmarks or platform compatibility. Run validation after edits.
