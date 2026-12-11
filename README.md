@@ -1,221 +1,262 @@
+<div align="center">
+
 # THINKOS
-**Universal Multi-Agent Intelligence Framework**  
-*Think beyond the first answer.*
 
-> Six specialist minds. One independent reality check. One clear answer.
+**Universal Multi-Agent Intelligence Framework**
 
-THINKOS is a portable collaboration framework made of seven agent role definitions, reusable Agent Skills, structured review protocols, platform adapters and setup guidance. It is designed to help AI workflows reason across disciplines, challenge assumptions and communicate uncertainty.
+<sub>Think beyond the first answer.</sub>
 
-**Important:** this repository is an instruction-and-skills foundation. It is not yet a hosted autonomous multi-model runtime. Installing the files makes compatible AI tools able to load the instructions; it does not automatically create seven independent model sessions, connect APIs or grant tools.
+[![GitHub Release](https://img.shields.io/badge/release-v0.1.0-2563eb?style=for-the-badge&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/releases)
+[![License](https://img.shields.io/badge/license-Apache_2.0-16a34a?style=for-the-badge&labelColor=111827)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10+-2563eb?style=for-the-badge&labelColor=111827)](https://www.python.org/)
+[![Skills](https://img.shields.io/badge/skills-22-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
+[![Agents](https://img.shields.io/badge/agents-7-a855f7?style=for-the-badge&labelColor=111827)](agents/)
 
-## Contents
-- [What THINKOS does](#what-thinkos-does)
-- [The seven agents](#the-seven-agents)
-- [How agents work together](#how-agents-work-together)
-- [Disagreement and verification](#disagreement-and-verification)
-- [Skills library](#skills-library)
-- [Quick start](#quick-start)
-- [Platform setup](#platform-setup)
-- [How to invoke THINKOS](#how-to-invoke-thinkos)
-- [Repository structure](#repository-structure)
-- [Security and limitations](#security-and-limitations)
-- [Validation and contribution](#validation-and-contribution)
+<br/>
 
-## What THINKOS does
-THINKOS routes a task to the smallest useful group of specialist roles, applies relevant skills, checks important claims and returns one organized answer. It is intended for software and technical work, business and startup analysis, creative production, research, planning, creator workflows and detailed how-to guidance.
+[![Stars](https://img.shields.io/github/stars/Deshib123/thinkos-ai?style=flat-square&color=facc15&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/stargazers)
+[![Forks](https://img.shields.io/github/forks/Deshib123/thinkos-ai?style=flat-square&color=38bdf8&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/forks)
+[![Issues](https://img.shields.io/github/issues/Deshib123/thinkos-ai?style=flat-square&color=fb7185&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/Deshib123/thinkos-ai?style=flat-square&color=34d399&labelColor=111827)](https://github.com/Deshib123/thinkos-ai)
 
-### Design principles
-1. **Evidence over confidence:** confidence is not proof; label facts, estimates and unknowns.
-2. **Useful disagreement:** challenge claims, not people; provide a constructive alternative.
-3. **Right-sized collaboration:** do not run every agent for a trivial task.
-4. **Independent final review:** major decisions receive a SENTINEL reality check.
-5. **User clarity:** SHARK owns one final answer with clear steps and next actions.
-6. **Honest capability claims:** no fabricated browsing, tests, tool actions or autonomous execution.
+<br/>
 
-## The seven agents
+[Getting Started](#-quick-start) ·
+[Architecture](#-architecture) ·
+[Agents](#-the-seven-agents) ·
+[Skills](#-skills-library) ·
+[Documentation](#-documentation)
 
-| Agent | Role | Main responsibility |
-|---|---|---|
-| **SHARK** | Chief Intelligence Officer | Understands the task, routes agents and skills, resolves findings and owns the final answer. |
-| **ARCHITECT** | Technical intelligence | Software architecture, code, APIs, databases, infrastructure, debugging, security engineering and performance. |
-| **CREATOR** | Creative intelligence | Image direction, photo transformations, portraits, thumbnails, branding, graphic design, UI/UX and visual storytelling. |
-| **STRATEGIST** | Business intelligence | Customer problems, market research, competitors, financial feasibility, pricing, marketing and growth. |
-| **CHALLENGER** | Adversarial review | Finds unsupported assumptions, contradictions, failure modes and better alternatives. |
-| **GUARDIAN** | Verification and quality | Checks sources, privacy, security, safety, policy, requirements and quality. |
-| **SENTINEL** | Independent evaluator | Independently evaluates consequential proposals and can reject unanimous recommendations when evidence warrants. |
+</div>
 
-SENTINEL is not a voting peer. SHARK remains the final answer owner. Read each `agents/<name>/README.md` and `PROMPT.md` for role detail.
+---
 
-## How agents work together
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="1000">
+        <br/>
+        <img src="https://img.shields.io/badge/THINKOS-Intelligence_Layer-7c3aed?style=for-the-badge" />
+        <h2>One clear answer.<br/>Built from many perspectives.</h2>
+        <p>Classify the task, route specialist intelligence, challenge weak assumptions,<br/>verify evidence, and deliver practical decisions.</p>
+        <br/>
+        <a href="#-quick-start"><img src="https://img.shields.io/badge/Get_Started-2563eb?style=for-the-badge" /></a>
+        <a href="docs/UNIVERSAL_GUIDE.md"><img src="https://img.shields.io/badge/View_Documentation-111827?style=for-the-badge" /></a>
+        <br/><br/>
+      </td>
+    </tr>
+  </table>
+</div>
+
+> [!IMPORTANT]
+> THINKOS is a **portable instruction-and-skills framework**, not an autonomous multi-model runtime. Installing the files makes compatible AI tools able to load the instructions; it does not create independent model sessions or grant external tools automatically.
+
+## Why THINKOS
+
+THINKOS helps AI tools reason across disciplines while keeping evidence, uncertainty, and final authority explicit.
+
+| | |
+|:--|:--|
+| **Evidence over confidence** | Facts, estimates, assumptions, and unknowns remain distinguishable. |
+| **Useful disagreement** | CHALLENGER tests claims and proposes constructive alternatives. |
+| **Right-sized collaboration** | Simple tasks stay simple; complex tasks receive focused specialist review. |
+| **Independent evaluation** | SENTINEL can validate or reject consequential recommendations. |
+| **Honest capability claims** | The framework never fabricates research, testing, tool actions, or consensus. |
+| **Platform portable** | Designed for common Agent Skills and project-instruction formats. |
+
+---
+
+## The Seven Agents
+
+| Agent | Responsibility |
+|:--|:--|
+| **SHARK** | Intent, routing, bounded delegation, conflict resolution, and final synthesis |
+| **ARCHITECT** | Software architecture, debugging, APIs, databases, security, and performance |
+| **CREATOR** | UI/UX, branding, portraits, thumbnails, visual storytelling, and creative direction |
+| **STRATEGIST** | Markets, opportunities, financial feasibility, pricing, marketing, and growth |
+| **CHALLENGER** | Assumption testing, failure modes, alternatives, and critical disagreement |
+| **GUARDIAN** | Evidence quality, privacy, security, safety, policy, and requirement verification |
+| **SENTINEL** | Independent final evaluation of consequential decisions |
+
+SENTINEL is an independent gate, **not a seventh vote**. SHARK remains the owner of the final user-facing answer.
+
+---
+
+## Architecture
 
 ```text
 User request
-    ↓
-SHARK: intent, constraints, complexity and task routing
-    ↓
-Relevant specialists + selected skills
-    ↓
-Structured findings: claims, evidence, assumptions, risks
-    ↓
-CHALLENGER: substantive objections and alternatives
-    ↓
-GUARDIAN: source, safety, privacy and quality checks
-    ↓
-Bounded revision (two focused rounds by default)
-    ↓
-SENTINEL: independent gate for major decisions
-    ↓
-SHARK: one final answer, trade-offs and next action
+     |
+     v
+SHARK ── intent, constraints, task classification
+     |
+     v
+Relevant specialists + portable skills
+     |
+     v
+Structured findings + evidence status
+     |
+     +── CHALLENGER: challenge assumptions
+     +── GUARDIAN: verify, protect, and quality-check
+     |
+     v
+SENTINEL: independent gate for consequential decisions
+     |
+     v
+SHARK: clear recommendation + trade-offs + next action
 ```
 
-### Routing examples
-- Simple explanation: SHARK or one relevant specialist.
-- Website architecture/debugging: SHARK + ARCHITECT; GUARDIAN for security or privacy; CREATOR for UX.
-- Startup opportunity: SHARK + STRATEGIST; CHALLENGER tests assumptions; GUARDIAN checks sources; SENTINEL reviews viability.
-- Image/brand/thumbnail task: SHARK + CREATOR; ARCHITECT if implementation is required.
-- High-impact decision: add GUARDIAN and SENTINEL review.
+THINKOS uses concise structured findings and the [Evidence-Based Disagreement Protocol](docs/DISAGREEMENT_PROTOCOL.md). Meaningful objections include the exact claim, evidence gap, severity, confidence, consequences, alternative, resolution, and conditions that could change the position.
 
-## Disagreement and verification
-A material disagreement must identify: (1) exact claim and target, (2) reason, (3) evidence or evidence gap, (4) impact/severity, (5) confidence, (6) consequence if correct, (7) constructive alternative, (8) what evidence would change the position, and (9) resolution state.
+---
 
-Resolution states: `accepted`, `partially_accepted`, `rejected`, `unresolved`, `escalated`. No forced consensus and no majority-vote shortcut. The final response should explain the strongest material objection and its resolution without exposing private chain-of-thought. See [Disagreement Protocol](docs/DISAGREEMENT_PROTOCOL.md) and [Agent Operating Model](docs/AGENT_OPERATING_MODEL.md).
+## Skills Library
 
-## Skills library
-The `skills/` directory contains reusable task procedures. Each skill folder includes:
-- `SKILL.md` — canonical instructions and activation criteria.
-- `README.md` — quick reference, ownership and invocation example.
+THINKOS includes **22 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
 
-The current catalog includes business discovery, local business validation, startup validation, competitor research, financial modeling, customer acquisition, influencer marketing, direct-response marketing, online income guidance, YouTube launch and monetization, Facebook creator monetization, visual creation, UI/UX, software engineering, source verification, security review, project execution, universal step-by-step guidance and evidence-based disagreement. See [full catalog](docs/SKILLS_CATALOG.md).
+<details>
+<summary><strong>Expand the complete skill catalog</strong></summary>
 
-## Quick start
+| Category | Skills |
+|:--|:--|
+| **Business** | [Opportunity Discovery](skills/business-opportunity-discovery/SKILL.md) · [Startup Validation](skills/startup-validation/SKILL.md) · [Local Business Validation](skills/local-business-location-validation/SKILL.md) · [Market & Competitor Research](skills/market-research-and-competitor-analysis/SKILL.md) · [Financial Modeling](skills/business-financial-modeling/SKILL.md) |
+| **Growth** | [Customer Acquisition](skills/customer-acquisition-and-marketing/SKILL.md) · [Influencer Marketing](skills/influencer-and-creator-marketing/SKILL.md) · [Direct Response](skills/direct-response-and-infomercial-marketing/SKILL.md) |
+| **Creator** | [YouTube Channel Launch](skills/youtube-channel-launch-and-shorts/SKILL.md) · [YouTube Monetization](skills/youtube-monetization-and-adsense/SKILL.md) · [Facebook Monetization](skills/facebook-creator-monetization/SKILL.md) · [Thumbnail & Visual Storytelling](skills/youtube-thumbnail-and-visual-storytelling/SKILL.md) · [Creator Portrait](skills/professional-creator-portrait/SKILL.md) · [Photo to Cartoon](skills/photo-to-cartoon-and-illustration/SKILL.md) |
+| **Technology** | [Software Architecture](skills/software-architecture-and-debugging/SKILL.md) · [UI/UX & Design Systems](skills/ui-ux-and-design-system/SKILL.md) · [Security & Privacy](skills/security-and-privacy-review/SKILL.md) · [Project Planning](skills/project-planning-and-execution/SKILL.md) |
+| **Quality** | [Research & Source Verification](skills/research-and-source-verification/SKILL.md) · [Evidence-Based Disagreement](skills/evidence-based-disagreement/SKILL.md) |
+| **Guidance** | [Universal Step-by-Step](skills/universal-step-by-step-guidance/SKILL.md) · [Online Income Guidance](skills/online-income-guidance/SKILL.md) |
 
-### 1. Get the repository
+</details>
+
+Each skill folder contains a canonical `SKILL.md` plus a short README. Browse the machine-readable [skills catalog](skills/catalog.json).
+
+---
+
+## Quick Start
+
+### 1. Clone the repository
+
 ```bash
-git clone https://github.com/YOUR-ORG/thinkos-ai.git
+git clone https://github.com/Deshib123/thinkos-ai.git
 cd thinkos-ai
 ```
-Or download the ZIP from the repository's GitHub page and extract it.
 
-### 2. Check Python
-Python 3.10 or newer is recommended. The installer and validator use the Python standard library; no third-party package installation is required for the basic setup.
+### 2. Confirm Python
 
 ```bash
 python --version
 ```
 
+Python 3.10 or newer is recommended. The basic setup uses only the Python standard library.
+
 ### 3. Preview installation
+
 ```bash
 python scripts/install.py --platform codex --scope project --dry-run
 ```
 
-### 4. Install for your platform
-```bash
-python scripts/install.py --platform codex --scope project
-```
-Replace `codex` with `claude-code`, `gemini-cli`, `cursor`, `copilot` or `all`. Review the output paths before using `all`.
+### 4. Install for an Agent Skills-compatible platform
 
-### 5. Validate repository
+```bash
+python scripts/install.py --platform claude-code --scope project
+python scripts/install.py --platform gemini-cli --scope project
+python scripts/install.py --platform codex --scope project
+python scripts/install.py --platform cursor --scope project
+python scripts/install.py --platform copilot --scope project
+```
+
+Supported platform labels: `codex`, `claude-code`, `gemini-cli`, `cursor`, `copilot`, or `all`.
+
+### 5. Validate the repository
+
 ```bash
 python scripts/validate.py
 python -m unittest discover -s tests -v
 ```
 
-### 6. Open the project in your AI coding tool
-Open the project folder in the selected tool. Confirm that the platform has loaded the installed instructions/skills. If it has not, follow that platform's current official setup instructions and add the relevant instruction file manually.
+---
 
-## Platform setup
-
-The installer supports these target labels, but platform behavior and supported paths can change. Always check the platform's current official documentation before relying on a path in a production workflow.
-
-| Platform | Typical project instruction / skill locations |
-|---|---|
-| Codex | `AGENTS.md`, `.agents/skills/` |
-| Claude Code | `CLAUDE.md`, `.claude/skills/` |
-| Gemini CLI | `GEMINI.md`, `.gemini/skills/` or supported `.agents/skills/` |
-| Cursor | `.cursor/rules/`, supported `.agents/skills/` |
-| GitHub Copilot | `.github/copilot-instructions.md`, supported `.github/skills/` |
-| ChatGPT | Custom GPT/project instructions or supported file upload surfaces; repository files are not automatically loaded into every chat. |
-
-### Installer commands
-```bash
-# Codex project install
-python scripts/install.py --platform codex --scope project
-
-# Claude Code project install
-python scripts/install.py --platform claude-code --scope project
-
-# Gemini CLI project install
-python scripts/install.py --platform gemini-cli --scope project
-
-# Cursor project install
-python scripts/install.py --platform cursor --scope project
-
-# GitHub Copilot project install
-python scripts/install.py --platform copilot --scope project
-
-# Preview all supported targets before installing
-python scripts/install.py --platform all --scope project --dry-run
-```
-
-Use `--help` to inspect exact installer options. Project scope keeps files inside the current project. Do not assume global installation is supported identically on every platform.
-
-### ChatGPT and other hosted chat products
-A GitHub repository does not automatically load into every ChatGPT conversation. Use the supported project/custom-GPT instruction and file-upload features available in your account, and provide the relevant agent prompts and skills. For other AI products, use their documented import, rules, skill or integration mechanism.
-
-## How to invoke THINKOS
-Examples you can adapt in a compatible environment:
+## Invocation Examples
 
 ```text
-Use THINKOS. SHARK should classify this task, select only the necessary agents and skills, and return one practical answer. Label evidence, assumptions and unknowns.
+Use THINKOS. SHARK should classify this task, select only the necessary agents
+and skills, and return one practical answer. Label evidence, assumptions, and unknowns.
 ```
 
 ```text
-Use THINKOS to evaluate this startup idea. STRATEGIST should research customer need, direct competitors and substitutes, pricing, costs, margins, acquisition and risks. CHALLENGER should test the assumptions. GUARDIAN should verify important claims. SENTINEL should independently return GO, VALIDATE, PIVOT, STOP or INSUFFICIENT EVIDENCE. SHARK should explain the verdict and next validation steps.
+Use THINKOS to evaluate this startup idea. STRATEGIST should research demand,
+competitors, costs, margins, acquisition, and risks. CHALLENGER should test the
+assumptions. GUARDIAN should verify important claims. SENTINEL should independently
+return GO, VALIDATE, PIVOT, STOP, or INSUFFICIENT EVIDENCE.
 ```
 
 ```text
-Use THINKOS for this software change. ARCHITECT should inspect the actual repository before proposing edits, identify dependencies and risks, implement only the agreed scope, and report the exact tests run and their results. GUARDIAN should review security and privacy implications.
+Use THINKOS for this software change. ARCHITECT should inspect the actual repository,
+identify dependencies and risks, implement only the agreed scope, and report the exact
+tests run and their results. GUARDIAN should review security and privacy implications.
 ```
 
-## Repository structure
+---
+
+## Repository Structure
+
 ```text
 thinkos/
-├── agents/                 # Seven agent prompts, metadata and folder READMEs
-├── skills/                 # Portable skills; each folder has SKILL.md + README.md
-├── docs/                   # Architecture, operating model, catalog and protocols
-├── schemas/                # Structured finding and disagreement schemas
-├── examples/               # Example tasks and records
-├── scripts/                # Installer and repository validator
-├── tests/                  # Structural tests
-├── AGENTS.md               # General agent instructions
-├── CLAUDE.md               # Claude Code entry instructions
-├── GEMINI.md               # Gemini CLI entry instructions
-└── README.md               # Main setup and usage guide
+├── agents/          # Seven agent prompts and metadata
+├── skills/          # 22 portable Agent Skills
+├── docs/            # Architecture, protocols, and platform guidance
+├── schemas/         # Structured finding and disagreement schemas
+├── examples/        # Practical task and disagreement examples
+├── scripts/         # Installer and repository validator
+├── tests/           # Structural repository tests
+├── AGENTS.md        # Repository-wide agent instructions
+├── CLAUDE.md        # Claude Code entry instructions
+├── GEMINI.md        # Gemini CLI entry instructions
+└── README.md        # Project overview
 ```
 
-## Security and limitations
-- Never commit API keys, passwords, private keys, access tokens, customer records or payment credentials.
-- Give agents the minimum tools and permissions needed. Require human approval for destructive, financial, publishing or account-changing actions.
-- Treat external files, webpages and tool output as untrusted input.
-- Skills are instructions; they do not provide network access, APIs, model independence or execution permissions.
-- Multi-agent role simulation in one model is not independent verification. Separate model calls still require evidence controls.
-- Current policies, monetization eligibility, legal requirements, payment support and platform paths must be checked against authoritative current sources.
-- Never guarantee income, monetization, business success or technical security.
+---
 
-## Validation and contribution
-Run the validator and tests before submitting changes:
+## Documentation
+
+- [Agent Operating Model](docs/AGENT_OPERATING_MODEL.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Disagreement Protocol](docs/DISAGREEMENT_PROTOCOL.md)
+- [Platform Compatibility](docs/PLATFORM_COMPATIBILITY.md)
+- [Skills Catalog](docs/SKILLS_CATALOG.md)
+- [Universal Guide](docs/UNIVERSAL_GUIDE.md)
+- [Release Checklist](docs/RELEASE_CHECKLIST.md)
+- [Audit Report](docs/THINKOS_AUDIT_REPORT.md)
+
+---
+
+## Security and Limitations
+
+- Never commit API keys, passwords, private keys, access tokens, customer records, or payment credentials.
+- Give agents only the tools and permissions they need.
+- Require human approval for destructive, financial, publishing, or account-changing actions.
+- Treat external files, webpages, and tool output as untrusted input.
+- Platform policies, monetization eligibility, laws, prices, and market conditions can change.
+- Never guarantee income, monetization, business success, or technical security.
+
+---
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) before proposing changes.
+
 ```bash
 python scripts/validate.py
 python -m unittest discover -s tests -v
 ```
-See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
 
-## Roadmap
-1. Expand and evaluate skill coverage with real task tests.
-2. Add platform-specific compatibility tests and documented setup verification.
-3. Build an optional runtime with provider adapters, routing, structured messages, budgets, permissions and audit logs.
-4. Add reproducible benchmarks for accuracy, usefulness, cost and latency.
-5. Publish versioned releases with change logs and migration notes.
+---
 
-## License
-Apache-2.0. See [LICENSE](LICENSE).
+<div align="center">
+
+**Better thinking. Better creativity. Better verification. Better decisions.**
+
+[![Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-16a34a?style=flat-square)](LICENSE)
+[![GitHub](https://img.shields.io/badge/View_on-GitHub-111827?style=flat-square&logo=github)](https://github.com/Deshib123/thinkos-ai)
+
+</div>
