@@ -21,11 +21,11 @@
 
 <br/>
 
-[Getting Started](#-quick-start) ·
-[Architecture](#-architecture) ·
-[Agents](#-the-seven-agents) ·
-[Skills](#-skills-library) ·
-[Documentation](#-documentation)
+[Getting Started](#quick-start) ·
+[Architecture](#architecture) ·
+[Agents](#the-seven-agents) ·
+[Skills](#skills-library) ·
+[Documentation](#documentation)
 
 </div>
 
@@ -40,7 +40,7 @@
         <h2>One clear answer.<br/>Built from many perspectives.</h2>
         <p>Classify the task, route specialist intelligence, challenge weak assumptions,<br/>verify evidence, and deliver practical decisions.</p>
         <br/>
-        <a href="#-quick-start"><img src="https://img.shields.io/badge/Get_Started-2563eb?style=for-the-badge" /></a>
+        <a href="#quick-start"><img src="https://img.shields.io/badge/Get_Started-2563eb?style=for-the-badge" /></a>
         <a href="docs/UNIVERSAL_GUIDE.md"><img src="https://img.shields.io/badge/View_Documentation-111827?style=for-the-badge" /></a>
         <br/><br/>
       </td>
