@@ -64,6 +64,7 @@ Do not force consensus, use majority voting or expose private chain-of-thought.
 | Learn about online income pathways and eligibility | `online-income-guidance` | STRATEGIST |
 | Turn permitted long-form video into short clips | `clipping` | CREATOR |
 | Learn video editing or edit a specific video | `video-editing` | CREATOR |
+| Make supplied text sound natural while preserving meaning | `humanizer` | CREATOR |
 
 Load only modules that materially help the task. Normally load 1 to 3; do not load unrelated modules.
 

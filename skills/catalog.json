@@ -1,5 +1,10 @@
 [
   {
+    "name": "humanizer",
+    "description": "Rewrite stiff or generic text to sound natural while preserving facts, meaning and the user's voice.",
+    "path": "skills/humanizer/SKILL.md"
+  },
+  {
     "name": "action-earn",
     "description": "Compare realistic online earning options and create a safe, eligibility-aware action plan.",
     "path": "skills/action-earn/SKILL.md"

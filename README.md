@@ -9,7 +9,7 @@
 [![GitHub Release](https://img.shields.io/badge/release-v0.1.0-2563eb?style=for-the-badge&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/releases)
 [![License](https://img.shields.io/badge/license-Apache_2.0-16a34a?style=for-the-badge&labelColor=111827)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10+-2563eb?style=for-the-badge&labelColor=111827)](https://www.python.org/)
-[![Skills](https://img.shields.io/badge/skills-42-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
+[![Skills](https://img.shields.io/badge/skills-43-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
 [![Agents](https://img.shields.io/badge/agents-7-a855f7?style=for-the-badge&labelColor=111827)](agents/)
 
 <br/>
@@ -112,7 +112,7 @@ THINKOS uses concise structured findings and the [Evidence-Based Disagreement Pr
 
 ## Skills Library
 
-THINKOS includes **42 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
+THINKOS includes **43 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
 
 | Skill | Lead agent | What it does |
 |:--|:--|:--|
@@ -151,6 +151,7 @@ THINKOS includes **42 portable skills** spanning software engineering, business 
 | [Action Earn](skills/action-earn/SKILL.md) | STRATEGIST | Ranks online earning paths and builds a cautious 7-day plan. |
 | [Clipping](skills/clipping/SKILL.md) | CREATOR | Selects permission-aware moments for short-form clips. |
 | [Video Editing](skills/video-editing/SKILL.md) | CREATOR | Teaches editing progressively and gives software-specific steps. |
+| [Humanizer](skills/humanizer/SKILL.md) | CREATOR | Makes supplied writing sound natural without changing facts or meaning. |
 | [Devil's Advocate](skills/devils-advocate/SKILL.md) | CHALLENGER | Stress-tests assumptions and proposes constructive alternatives. |
 | [Evidence-Based Disagreement](skills/evidence-based-disagreement/SKILL.md) | CHALLENGER | Structures objections with evidence, impact and resolution. |
 | [Task Manager](skills/task-manager/SKILL.md) | SHARK | Breaks goals into tasks, dependencies, owners and checkpoints. |
@@ -234,7 +235,7 @@ tests run and their results. GUARDIAN should review security and privacy implica
 ```text
 thinkos/
 ├── agents/          # Seven agent prompts and metadata
-├── skills/          # 42 portable Agent Skills
+├── skills/          # 43 portable Agent Skills
 ├── docs/            # Architecture, protocols, and platform guidance
 ├── schemas/         # Structured finding and disagreement schemas
 ├── examples/        # Practical task and disagreement examples

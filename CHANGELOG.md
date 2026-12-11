@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added the `humanizer` skill for natural, meaning-preserving text revisions.
 - Added `action-earn`, `clipping` and `video-editing` portable skill modules.
 - Extended `content-studio` with Developer Education and Workforce Infrastructure modes.
 - Added `prd-planner` as the default approval gate before new builds.
