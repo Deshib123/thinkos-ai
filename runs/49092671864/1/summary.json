@@ -1,0 +1,31 @@
+{
+  "total": 0,
+  "passed": 0,
+  "failed": 0,
+  "incomplete": 0,
+  "overall_passed": false,
+  "overall_status": "error",
+  "total_validators": 0,
+  "total_errors": 0,
+  "total_warnings": 0,
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "skills": [],
+  "error": "The CI integration supports at most 100 skills per run.",
+  "execution": {
+    "run_url": "https://github.com/Deshib123/thinkos-ai/actions/runs/49092671864",
+    "commit": "af56fc0065532592bdfeb56d6fafab5a36dbec58",
+    "image": "ghcr.io/nvidia/skillevaluator-tier1@sha256:8dc128ce8c6b1159115ad11ff6144253ab538227ce4f904c54a00c4bce15dc13",
+    "report_url": "https://deshib123.github.io/thinkos-ai/runs/49092671864/1/",
+    "llm_enabled": false,
+    "workflow_sha": "af56fc0065532592bdfeb56d6fafab5a36dbec58"
+  },
+  "enforcement": {
+    "mode": "strict",
+    "downgraded": false
+  }
+}
