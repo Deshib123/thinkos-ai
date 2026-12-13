@@ -1,0 +1,1016 @@
+{
+  "total": 54,
+  "passed": 52,
+  "failed": 2,
+  "incomplete": 2,
+  "overall_passed": false,
+  "overall_status": "incomplete",
+  "total_validators": 702,
+  "total_errors": 2,
+  "total_warnings": 1119,
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 184,
+    "low": 511
+  },
+  "skills": [
+    {
+      "path": "skills/action-earn",
+      "report_dir": "skill-001",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/brand-builder",
+      "report_dir": "skill-002",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/business-financial-modeling",
+      "report_dir": "skill-003",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/business-opportunity-discovery",
+      "report_dir": "skill-004",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/clipping",
+      "report_dir": "skill-005",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/code-review",
+      "report_dir": "skill-006",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/content-studio",
+      "report_dir": "skill-007",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/customer-acquisition-and-marketing",
+      "report_dir": "skill-008",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/database-designer",
+      "report_dir": "skill-009",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/debugger",
+      "report_dir": "skill-010",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/deploy-checklist",
+      "report_dir": "skill-011",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/devils-advocate",
+      "report_dir": "skill-012",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/direct-response-and-infomercial-marketing",
+      "report_dir": "skill-013",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/evidence-based-disagreement",
+      "report_dir": "skill-014",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/facebook-creator-monetization",
+      "report_dir": "skill-015",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/fact-check",
+      "report_dir": "skill-016",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/humanizer",
+      "report_dir": "skill-017",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/influencer-and-creator-marketing",
+      "report_dir": "skill-018",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/launch-planner",
+      "report_dir": "skill-019",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/local-business-location-validation",
+      "report_dir": "skill-020",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/market-research",
+      "report_dir": "skill-021",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/market-research-and-competitor-analysis",
+      "report_dir": "skill-022",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/money-planner",
+      "report_dir": "skill-023",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/online-income-guidance",
+      "report_dir": "skill-024",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/photo-to-cartoon-and-illustration",
+      "report_dir": "skill-025",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/prd-planner",
+      "report_dir": "skill-026",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/professional-creator-portrait",
+      "report_dir": "skill-027",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/project-planning-and-execution",
+      "report_dir": "skill-028",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/prompt-engineer",
+      "report_dir": "skill-029",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/research-and-source-verification",
+      "report_dir": "skill-030",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/security-and-privacy-review",
+      "report_dir": "skill-031",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/security-audit",
+      "report_dir": "skill-032",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/software-architecture-and-debugging",
+      "report_dir": "skill-033",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/startup-validation",
+      "report_dir": "skill-034",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/task-manager",
+      "report_dir": "skill-035",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/think-os",
+      "report_dir": "skill-036",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 7
+      }
+    },
+    {
+      "path": "skills/ui-ux-and-design-system",
+      "report_dir": "skill-037",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/ui-ux-design",
+      "report_dir": "skill-038",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 10
+      }
+    },
+    {
+      "path": "skills/universal-step-by-step-guidance",
+      "report_dir": "skill-039",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/video-editing",
+      "report_dir": "skill-040",
+      "exit_code": 1,
+      "overall_status": "incomplete",
+      "incomplete_scans": [
+        "skillspector"
+      ],
+      "passed": false,
+      "total_validators": 13,
+      "total_errors": 1,
+      "total_warnings": 47,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 14,
+        "low": 23
+      }
+    },
+    {
+      "path": "skills/video-editing/cinematic-color",
+      "report_dir": "skill-041",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/video-editing/kinetic-typography",
+      "report_dir": "skill-042",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/video-editing/motion-captions",
+      "report_dir": "skill-043",
+      "exit_code": 1,
+      "overall_status": "incomplete",
+      "incomplete_scans": [
+        "skillspector"
+      ],
+      "passed": false,
+      "total_validators": 13,
+      "total_errors": 1,
+      "total_warnings": 38,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 13,
+        "low": 16
+      }
+    },
+    {
+      "path": "skills/video-editing/motion-graphics",
+      "report_dir": "skill-044",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 18,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 7
+      }
+    },
+    {
+      "path": "skills/video-editing/platform-export",
+      "report_dir": "skill-045",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 7
+      }
+    },
+    {
+      "path": "skills/video-editing/quality-review",
+      "report_dir": "skill-046",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/video-editing/render-output",
+      "report_dir": "skill-047",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/video-editing/scene-analysis",
+      "report_dir": "skill-048",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/video-editing/sound-design",
+      "report_dir": "skill-049",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 18,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 7
+      }
+    },
+    {
+      "path": "skills/video-editing/transcript-preparation",
+      "report_dir": "skill-050",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/video-editing/video-director",
+      "report_dir": "skill-051",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/youtube-channel-launch-and-shorts",
+      "report_dir": "skill-052",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/youtube-monetization-and-adsense",
+      "report_dir": "skill-053",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/youtube-thumbnail-and-visual-storytelling",
+      "report_dir": "skill-054",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 2,
+        "low": 10
+      }
+    }
+  ],
+  "selection": {
+    "mode": "all",
+    "base": null,
+    "head": null,
+    "discovered": 54,
+    "selected": [
+      "skills/action-earn",
+      "skills/brand-builder",
+      "skills/business-financial-modeling",
+      "skills/business-opportunity-discovery",
+      "skills/clipping",
+      "skills/code-review",
+      "skills/content-studio",
+      "skills/customer-acquisition-and-marketing",
+      "skills/database-designer",
+      "skills/debugger",
+      "skills/deploy-checklist",
+      "skills/devils-advocate",
+      "skills/direct-response-and-infomercial-marketing",
+      "skills/evidence-based-disagreement",
+      "skills/facebook-creator-monetization",
+      "skills/fact-check",
+      "skills/humanizer",
+      "skills/influencer-and-creator-marketing",
+      "skills/launch-planner",
+      "skills/local-business-location-validation",
+      "skills/market-research",
+      "skills/market-research-and-competitor-analysis",
+      "skills/money-planner",
+      "skills/online-income-guidance",
+      "skills/photo-to-cartoon-and-illustration",
+      "skills/prd-planner",
+      "skills/professional-creator-portrait",
+      "skills/project-planning-and-execution",
+      "skills/prompt-engineer",
+      "skills/research-and-source-verification",
+      "skills/security-and-privacy-review",
+      "skills/security-audit",
+      "skills/software-architecture-and-debugging",
+      "skills/startup-validation",
+      "skills/task-manager",
+      "skills/think-os",
+      "skills/ui-ux-and-design-system",
+      "skills/ui-ux-design",
+      "skills/universal-step-by-step-guidance",
+      "skills/video-editing",
+      "skills/video-editing/cinematic-color",
+      "skills/video-editing/kinetic-typography",
+      "skills/video-editing/motion-captions",
+      "skills/video-editing/motion-graphics",
+      "skills/video-editing/platform-export",
+      "skills/video-editing/quality-review",
+      "skills/video-editing/render-output",
+      "skills/video-editing/scene-analysis",
+      "skills/video-editing/sound-design",
+      "skills/video-editing/transcript-preparation",
+      "skills/video-editing/video-director",
+      "skills/youtube-channel-launch-and-shorts",
+      "skills/youtube-monetization-and-adsense",
+      "skills/youtube-thumbnail-and-visual-storytelling"
+    ],
+    "deleted": []
+  },
+  "execution": {
+    "run_url": "https://github.com/Deshib123/thinkos-ai/actions/runs/49093501127",
+    "commit": "7840befd9e246f6831d28a5aeeeee2e842ec4cea",
+    "image": "ghcr.io/nvidia/skillevaluator-tier1@sha256:8dc128ce8c6b1159115ad11ff6144253ab538227ce4f904c54a00c4bce15dc13",
+    "report_url": "https://deshib123.github.io/thinkos-ai/runs/49093501127/1/",
+    "llm_enabled": false,
+    "workflow_sha": "7840befd9e246f6831d28a5aeeeee2e842ec4cea"
+  },
+  "enforcement": {
+    "mode": "strict",
+    "downgraded": false
+  }
+}
