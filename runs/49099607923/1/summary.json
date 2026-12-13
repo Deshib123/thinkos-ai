@@ -1,0 +1,1048 @@
+{
+  "total": 56,
+  "passed": 56,
+  "failed": 0,
+  "incomplete": 0,
+  "overall_passed": true,
+  "overall_status": "passed",
+  "total_validators": 728,
+  "total_errors": 0,
+  "total_warnings": 1054,
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 244,
+    "low": 418
+  },
+  "skills": [
+    {
+      "path": "skills/income-architect/affiliate-business-discovery",
+      "report_dir": "skill-001",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-automation-agency-builder",
+      "report_dir": "skill-002",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-automation-client-discovery",
+      "report_dir": "skill-003",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-automation-service-pricing",
+      "report_dir": "skill-004",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-business-client-acquisition",
+      "report_dir": "skill-005",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 16,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 5
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-business-competitor-analysis",
+      "report_dir": "skill-006",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-business-financial-modeling",
+      "report_dir": "skill-007",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-business-idea-comparison",
+      "report_dir": "skill-008",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-business-mvp-validation",
+      "report_dir": "skill-009",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-business-opportunity-discovery",
+      "report_dir": "skill-010",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-business-risk-assessment",
+      "report_dir": "skill-011",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-content-agency-builder",
+      "report_dir": "skill-012",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-content-quality-control",
+      "report_dir": "skill-013",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 16,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 5
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-content-service-packaging",
+      "report_dir": "skill-014",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-data-analysis-service",
+      "report_dir": "skill-015",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-data-dashboard-planner",
+      "report_dir": "skill-016",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-data-service-builder",
+      "report_dir": "skill-017",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 16,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 5
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-education-business-builder",
+      "report_dir": "skill-018",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-micro-saas-mvp-planning",
+      "report_dir": "skill-019",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-micro-saas-pricing-strategy",
+      "report_dir": "skill-020",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-micro-saas-validation",
+      "report_dir": "skill-021",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-microbusiness-builder",
+      "report_dir": "skill-022",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-recurring-revenue-model",
+      "report_dir": "skill-023",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-service-delivery-workflow",
+      "report_dir": "skill-024",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-training-curriculum-designer",
+      "report_dir": "skill-025",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-workflow-design",
+      "report_dir": "skill-026",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/ai-workshop-business-planner",
+      "report_dir": "skill-027",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 17,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 6
+      }
+    },
+    {
+      "path": "skills/income-architect/beginner-income-roadmap",
+      "report_dir": "skill-028",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/country-specific-income-eligibility",
+      "report_dir": "skill-029",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/creator-monetization-research",
+      "report_dir": "skill-030",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/digital-product-opportunity-discovery",
+      "report_dir": "skill-031",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/digital-product-opportunity-engine",
+      "report_dir": "skill-032",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/digital-product-validation",
+      "report_dir": "skill-033",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/first-customer-acquisition",
+      "report_dir": "skill-034",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/first-customer-engine",
+      "report_dir": "skill-035",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/freelance-platform-research",
+      "report_dir": "skill-036",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/freelance-pricing-strategy",
+      "report_dir": "skill-037",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/freelancing-business-launch",
+      "report_dir": "skill-038",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/global-payment-compatibility-checker",
+      "report_dir": "skill-039",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/income-diversification-planner",
+      "report_dir": "skill-040",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/income-execution-coach",
+      "report_dir": "skill-041",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/income-opportunity-discovery",
+      "report_dir": "skill-042",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 19,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/income-opportunity-intelligence-engine",
+      "report_dir": "skill-043",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/income-opportunity-scoring",
+      "report_dir": "skill-044",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 18,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 7
+      }
+    },
+    {
+      "path": "skills/income-architect/income-reality-checker",
+      "report_dir": "skill-045",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/income-scam-detection",
+      "report_dir": "skill-046",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/legitimate-microtask-research",
+      "report_dir": "skill-047",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/local-service-business-discovery",
+      "report_dir": "skill-048",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/opportunity-comparison",
+      "report_dir": "skill-049",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/opportunity-failure-analyzer",
+      "report_dir": "skill-050",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/portfolio-project-builder",
+      "report_dir": "skill-051",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 4,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/secondhand-resale-business",
+      "report_dir": "skill-052",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/side-business-cost-calculator",
+      "report_dir": "skill-053",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 20,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 8
+      }
+    },
+    {
+      "path": "skills/income-architect/skill-to-income-mapping",
+      "report_dir": "skill-054",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/skill-to-market-mapper",
+      "report_dir": "skill-055",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    },
+    {
+      "path": "skills/income-architect/youtube-channel-business",
+      "report_dir": "skill-056",
+      "exit_code": 0,
+      "overall_status": "passed",
+      "incomplete_scans": [],
+      "passed": true,
+      "total_validators": 13,
+      "total_errors": 0,
+      "total_warnings": 21,
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 9
+      }
+    }
+  ],
+  "selection": {
+    "mode": "all",
+    "base": null,
+    "head": null,
+    "discovered": 56,
+    "selected": [
+      "skills/income-architect/affiliate-business-discovery",
+      "skills/income-architect/ai-automation-agency-builder",
+      "skills/income-architect/ai-automation-client-discovery",
+      "skills/income-architect/ai-automation-service-pricing",
+      "skills/income-architect/ai-business-client-acquisition",
+      "skills/income-architect/ai-business-competitor-analysis",
+      "skills/income-architect/ai-business-financial-modeling",
+      "skills/income-architect/ai-business-idea-comparison",
+      "skills/income-architect/ai-business-mvp-validation",
+      "skills/income-architect/ai-business-opportunity-discovery",
+      "skills/income-architect/ai-business-risk-assessment",
+      "skills/income-architect/ai-content-agency-builder",
+      "skills/income-architect/ai-content-quality-control",
+      "skills/income-architect/ai-content-service-packaging",
+      "skills/income-architect/ai-data-analysis-service",
+      "skills/income-architect/ai-data-dashboard-planner",
+      "skills/income-architect/ai-data-service-builder",
+      "skills/income-architect/ai-education-business-builder",
+      "skills/income-architect/ai-micro-saas-mvp-planning",
+      "skills/income-architect/ai-micro-saas-pricing-strategy",
+      "skills/income-architect/ai-micro-saas-validation",
+      "skills/income-architect/ai-microbusiness-builder",
+      "skills/income-architect/ai-recurring-revenue-model",
+      "skills/income-architect/ai-service-delivery-workflow",
+      "skills/income-architect/ai-training-curriculum-designer",
+      "skills/income-architect/ai-workflow-design",
+      "skills/income-architect/ai-workshop-business-planner",
+      "skills/income-architect/beginner-income-roadmap",
+      "skills/income-architect/country-specific-income-eligibility",
+      "skills/income-architect/creator-monetization-research",
+      "skills/income-architect/digital-product-opportunity-discovery",
+      "skills/income-architect/digital-product-opportunity-engine",
+      "skills/income-architect/digital-product-validation",
+      "skills/income-architect/first-customer-acquisition",
+      "skills/income-architect/first-customer-engine",
+      "skills/income-architect/freelance-platform-research",
+      "skills/income-architect/freelance-pricing-strategy",
+      "skills/income-architect/freelancing-business-launch",
+      "skills/income-architect/global-payment-compatibility-checker",
+      "skills/income-architect/income-diversification-planner",
+      "skills/income-architect/income-execution-coach",
+      "skills/income-architect/income-opportunity-discovery",
+      "skills/income-architect/income-opportunity-intelligence-engine",
+      "skills/income-architect/income-opportunity-scoring",
+      "skills/income-architect/income-reality-checker",
+      "skills/income-architect/income-scam-detection",
+      "skills/income-architect/legitimate-microtask-research",
+      "skills/income-architect/local-service-business-discovery",
+      "skills/income-architect/opportunity-comparison",
+      "skills/income-architect/opportunity-failure-analyzer",
+      "skills/income-architect/portfolio-project-builder",
+      "skills/income-architect/secondhand-resale-business",
+      "skills/income-architect/side-business-cost-calculator",
+      "skills/income-architect/skill-to-income-mapping",
+      "skills/income-architect/skill-to-market-mapper",
+      "skills/income-architect/youtube-channel-business"
+    ],
+    "deleted": []
+  },
+  "execution": {
+    "run_url": "https://github.com/Deshib123/thinkos-ai/actions/runs/49099607923",
+    "commit": "9c4ee7ef6b0e31c7ba1fbde0619e993961e8e6b9",
+    "image": "ghcr.io/nvidia/skillevaluator-tier1@sha256:8dc128ce8c6b1159115ad11ff6144253ab538227ce4f904c54a00c4bce15dc13",
+    "report_url": "https://deshib123.github.io/thinkos-ai/runs/49099607923/1/",
+    "llm_enabled": false,
+    "workflow_sha": "9c4ee7ef6b0e31c7ba1fbde0619e993961e8e6b9"
+  },
+  "enforcement": {
+    "mode": "strict",
+    "downgraded": false
+  }
+}
