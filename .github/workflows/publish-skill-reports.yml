@@ -4,6 +4,7 @@ name: Publish skill reports
   workflow_run:
     workflows:
     - Skill checks
+    - Income Architect Skill checks
     types:
     - completed
   workflow_dispatch:
@@ -30,6 +31,6 @@ jobs:
       run-attempt: ${{ format('{0}', github.event.workflow_run.run_attempt || inputs.run-attempt) }}
       report-base-url: https://deshib123.github.io/thinkos-ai/
       trusted-evaluator-shas: 108fab86c5c0a8e1548289c036f0977a8c934bf3
-      trusted-caller-blobs: 2e33010bc1093152548023504070094a0d8bb0e8
+      trusted-caller-blobs: 529fb3c0d583d77481453a586cc626a7d4ccd076,57d38673da32c108398ea17217eaa576bebe45ae
       tools-ref: 108fab86c5c0a8e1548289c036f0977a8c934bf3
       tools-repository: NVIDIA/SkillEvaluator
