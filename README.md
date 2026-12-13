@@ -9,8 +9,8 @@
 [![GitHub Release](https://img.shields.io/badge/release-v0.1.0-2563eb?style=for-the-badge&labelColor=111827)](https://github.com/Deshib123/thinkos-ai/releases)
 [![License](https://img.shields.io/badge/license-Apache_2.0-16a34a?style=for-the-badge&labelColor=111827)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10+-2563eb?style=for-the-badge&labelColor=111827)](https://www.python.org/)
-[![Skills](https://img.shields.io/badge/skills-43-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
-[![Agents](https://img.shields.io/badge/agents-7-a855f7?style=for-the-badge&labelColor=111827)](agents/)
+[![Skills](https://img.shields.io/badge/skills-110-7c3aed?style=for-the-badge&labelColor=111827)](skills/catalog.json)
+[![Core Agents](https://img.shields.io/badge/core_agents-7-a855f7?style=for-the-badge&labelColor=111827)](agents/)
 
 <br/>
 
@@ -80,6 +80,12 @@ THINKOS helps AI tools reason across disciplines while keeping evidence, uncerta
 
 SENTINEL is an independent gate, **not a seventh vote**. SHARK remains the owner of the final user-facing answer.
 
+### Specialist Agent
+
+**INCOME ARCHITECT** is a separate specialist for lawful, eligibility-aware earning opportunity discovery, evaluation and execution. It does not replace or add to the seven core agents.
+
+It also maintains an AI business knowledge base covering 50 original ideas and 20 separately labeled proposed expansions, with reusable SaaS, automation, content, education and data-service workflows.
+
 ---
 
 ## Architecture
@@ -112,7 +118,7 @@ THINKOS uses concise structured findings and the [Evidence-Based Disagreement Pr
 
 ## Skills Library
 
-THINKOS includes **43 portable skills** spanning software engineering, business analysis, creator workflows, research, safety, visual design, and practical guidance.
+THINKOS includes **110 portable skills** spanning software engineering, business analysis, creator workflows, income opportunities, AI business validation, video editing, research, safety, visual design, and practical guidance.
 
 | Skill | Lead agent | What it does |
 |:--|:--|:--|
@@ -235,7 +241,7 @@ tests run and their results. GUARDIAN should review security and privacy implica
 ```text
 thinkos/
 ├── agents/          # Seven agent prompts and metadata
-├── skills/          # 43 portable Agent Skills
+├── skills/          # 110 portable Agent Skills
 ├── docs/            # Architecture, protocols, and platform guidance
 ├── schemas/         # Structured finding and disagreement schemas
 ├── examples/        # Practical task and disagreement examples

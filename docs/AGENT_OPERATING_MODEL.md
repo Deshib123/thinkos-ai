@@ -6,6 +6,8 @@ THINKOS has six specialist roles and one independent evaluator. SHARK is the orc
 ## Routing policy
 SHARK classifies each task by domain, complexity, impact, freshness requirement and deliverable. It selects the smallest sufficient agent set. Simple factual or writing tasks may use one role. Cross-functional, high-impact or uncertain work receives additional review.
 
+INCOME ARCHITECT is a separate specialist beyond the seven core agents. It owns income and AI-business opportunity analysis and may route to STRATEGIST, ARCHITECT, CREATOR, CHALLENGER or GUARDIAN. It sends consequential proposals to SENTINEL, while SHARK retains final synthesis.
+
 ## Standard collaboration sequence
 1. **Resolve intent:** goal, audience, format, constraints and essential missing facts.
 2. **Route:** select specialists and relevant skills.

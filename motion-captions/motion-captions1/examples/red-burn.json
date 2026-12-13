@@ -1,0 +1,121 @@
+{
+ "preset": "red-burn",
+ "duration": 6.5,
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 0.9,
+   "exit": "cut",
+   "lines": [
+    {
+     "words": [
+      {
+       "t": "I",
+       "at": 0.05
+      },
+      {
+       "t": "left",
+       "at": 0.25
+      },
+      {
+       "t": "my",
+       "at": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 0.9,
+   "end": 2.6,
+   "lines": [
+    {
+     "role": "hero",
+     "words": [
+      {
+       "t": "$30,000",
+       "at": 0.9
+      }
+     ]
+    },
+    {
+     "role": "script",
+     "overlap": true,
+     "words": [
+      {
+       "t": "Business",
+       "at": 1.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 5.0,
+   "end": 6.5,
+   "lines": [
+    {
+     "words": [
+      {
+       "t": "Pure",
+       "at": 5.05
+      }
+     ]
+    },
+    {
+     "role": "script",
+     "color": "accent",
+     "words": [
+      {
+       "t": "Burnout.",
+       "at": 5.4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "punches": [
+  {
+   "at": 0.9,
+   "until": 2.6,
+   "scale": 1.12
+  }
+ ],
+ "cutaways": [
+  {
+   "start": 2.6,
+   "end": 5.0,
+   "title": [
+    {
+     "t": "Selling",
+     "at": 2.7
+    },
+    {
+     "t": "low-ticket",
+     "at": 3.0
+    }
+   ],
+   "items": [
+    {
+     "label": "Canva",
+     "x": 190,
+     "y": 860,
+     "at": 3.3
+    },
+    {
+     "label": "N",
+     "x": 410,
+     "y": 750,
+     "at": 3.45
+    },
+    {
+     "label": "Lr",
+     "x": 630,
+     "y": 870,
+     "at": 3.6
+    }
+   ]
+  }
+ ]
+}

@@ -213,5 +213,340 @@
     "name": "security-and-privacy-review",
     "description": "Review workflows and systems for privacy, secrets handling, permissions, prompt injection and operational safety.",
     "path": "skills/security-and-privacy-review/SKILL.md"
+  },
+  {
+    "name": "income-opportunity-discovery",
+    "description": "Discover legitimate income opportunities that fit the user's constraints.",
+    "path": "skills/income-architect/income-opportunity-discovery/SKILL.md"
+  },
+  {
+    "name": "skill-to-income-mapping",
+    "description": "Map existing skills to services, products or employment opportunities.",
+    "path": "skills/income-architect/skill-to-income-mapping/SKILL.md"
+  },
+  {
+    "name": "beginner-income-roadmap",
+    "description": "Create a low-cost, eligibility-aware roadmap for beginners.",
+    "path": "skills/income-architect/beginner-income-roadmap/SKILL.md"
+  },
+  {
+    "name": "country-specific-income-eligibility",
+    "description": "Check country, age and platform eligibility constraints.",
+    "path": "skills/income-architect/country-specific-income-eligibility/SKILL.md"
+  },
+  {
+    "name": "opportunity-comparison",
+    "description": "Compare earning opportunities with a consistent evidence and risk framework.",
+    "path": "skills/income-architect/opportunity-comparison/SKILL.md"
+  },
+  {
+    "name": "income-scam-detection",
+    "description": "Identify warning signs in suspicious earning offers.",
+    "path": "skills/income-architect/income-scam-detection/SKILL.md"
+  },
+  {
+    "name": "income-reality-checker",
+    "description": "Challenge exaggerated income claims and unsupported timelines.",
+    "path": "skills/income-architect/income-reality-checker/SKILL.md"
+  },
+  {
+    "name": "income-opportunity-scoring",
+    "description": "Score opportunities for fit, evidence, cost and execution feasibility.",
+    "path": "skills/income-architect/income-opportunity-scoring/SKILL.md"
+  },
+  {
+    "name": "freelancing-business-launch",
+    "description": "Plan a lawful freelance service business from offer through delivery.",
+    "path": "skills/income-architect/freelancing-business-launch/SKILL.md"
+  },
+  {
+    "name": "freelance-platform-research",
+    "description": "Verify and compare freelance marketplaces.",
+    "path": "skills/income-architect/freelance-platform-research/SKILL.md"
+  },
+  {
+    "name": "portfolio-project-builder",
+    "description": "Create truthful portfolio evidence for freelance services.",
+    "path": "skills/income-architect/portfolio-project-builder/SKILL.md"
+  },
+  {
+    "name": "freelance-pricing-strategy",
+    "description": "Set defensible freelance prices from scope, value and cost.",
+    "path": "skills/income-architect/freelance-pricing-strategy/SKILL.md"
+  },
+  {
+    "name": "youtube-channel-business",
+    "description": "Plan a compliant and sustainable YouTube channel business.",
+    "path": "skills/income-architect/youtube-channel-business/SKILL.md"
+  },
+  {
+    "name": "creator-monetization-research",
+    "description": "Research creator revenue models and verify eligibility.",
+    "path": "skills/income-architect/creator-monetization-research/SKILL.md"
+  },
+  {
+    "name": "affiliate-business-discovery",
+    "description": "Discover lawful affiliate opportunities based on audience fit.",
+    "path": "skills/income-architect/affiliate-business-discovery/SKILL.md"
+  },
+  {
+    "name": "digital-product-opportunity-discovery",
+    "description": "Discover digital products around validated customer problems.",
+    "path": "skills/income-architect/digital-product-opportunity-discovery/SKILL.md"
+  },
+  {
+    "name": "digital-product-validation",
+    "description": "Validate digital product demand before full production.",
+    "path": "skills/income-architect/digital-product-validation/SKILL.md"
+  },
+  {
+    "name": "local-service-business-discovery",
+    "description": "Discover lawful local services based on neighborhood demand.",
+    "path": "skills/income-architect/local-service-business-discovery/SKILL.md"
+  },
+  {
+    "name": "secondhand-resale-business",
+    "description": "Evaluate resale inventory, fees, demand and legal constraints.",
+    "path": "skills/income-architect/secondhand-resale-business/SKILL.md"
+  },
+  {
+    "name": "legitimate-microtask-research",
+    "description": "Screen surveys, testing and microtask platforms for legitimacy.",
+    "path": "skills/income-architect/legitimate-microtask-research/SKILL.md"
+  },
+  {
+    "name": "first-customer-acquisition",
+    "description": "Create a permission-aware plan to find the first customer.",
+    "path": "skills/income-architect/first-customer-acquisition/SKILL.md"
+  },
+  {
+    "name": "side-business-cost-calculator",
+    "description": "Estimate startup and operating costs with explicit assumptions.",
+    "path": "skills/income-architect/side-business-cost-calculator/SKILL.md"
+  },
+  {
+    "name": "income-opportunity-intelligence-engine",
+    "description": "Combine discovery, eligibility, feasibility and ranking.",
+    "path": "skills/income-architect/income-opportunity-intelligence-engine/SKILL.md"
+  },
+  {
+    "name": "skill-to-market-mapper",
+    "description": "Map capabilities to specific service or employer markets.",
+    "path": "skills/income-architect/skill-to-market-mapper/SKILL.md"
+  },
+  {
+    "name": "first-customer-engine",
+    "description": "Build a trust and acquisition system for the first paid customer.",
+    "path": "skills/income-architect/first-customer-engine/SKILL.md"
+  },
+  {
+    "name": "global-payment-compatibility-checker",
+    "description": "Check payout country, currency, withdrawal method and fees.",
+    "path": "skills/income-architect/global-payment-compatibility-checker/SKILL.md"
+  },
+  {
+    "name": "ai-microbusiness-builder",
+    "description": "Identify bounded, lawful AI-assisted services or software.",
+    "path": "skills/income-architect/ai-microbusiness-builder/SKILL.md"
+  },
+  {
+    "name": "digital-product-opportunity-engine",
+    "description": "Map validated problems to digital product opportunities.",
+    "path": "skills/income-architect/digital-product-opportunity-engine/SKILL.md"
+  },
+  {
+    "name": "income-diversification-planner",
+    "description": "Plan multiple income sources without overcommitting resources.",
+    "path": "skills/income-architect/income-diversification-planner/SKILL.md"
+  },
+  {
+    "name": "opportunity-failure-analyzer",
+    "description": "Identify likely opportunity failures and low-cost mitigations.",
+    "path": "skills/income-architect/opportunity-failure-analyzer/SKILL.md"
+  },
+  {
+    "name": "income-execution-coach",
+    "description": "Convert an opportunity into measurable execution milestones.",
+    "path": "skills/income-architect/income-execution-coach/SKILL.md"
+  },
+  {
+    "name": "video-director",
+    "description": "Lead a portable video-editing workflow from footage inspection through final quality review.",
+    "path": "skills/video-editing/video-director/SKILL.md"
+  },
+  {
+    "name": "scene-analysis",
+    "description": "Inspect footage, composition, lighting, audio and edit opportunities.",
+    "path": "skills/video-editing/scene-analysis/SKILL.md"
+  },
+  {
+    "name": "transcript-preparation",
+    "description": "Produce and verify timestamped transcripts for synchronized editing.",
+    "path": "skills/video-editing/transcript-preparation/SKILL.md"
+  },
+  {
+    "name": "motion-captions",
+    "description": "Create animated captions and motion graphics for vertical talking-head videos.",
+    "path": "skills/video-editing/motion-captions/SKILL.md"
+  },
+  {
+    "name": "kinetic-typography",
+    "description": "Design readable animated typography synchronized to speech or music.",
+    "path": "skills/video-editing/kinetic-typography/SKILL.md"
+  },
+  {
+    "name": "motion-graphics",
+    "description": "Plan and execute reusable motion graphics, transitions and visual beats.",
+    "path": "skills/video-editing/motion-graphics/SKILL.md"
+  },
+  {
+    "name": "cinematic-color",
+    "description": "Improve exposure, contrast, skin tone and shot consistency.",
+    "path": "skills/video-editing/cinematic-color/SKILL.md"
+  },
+  {
+    "name": "sound-design",
+    "description": "Build licensed, clear and synchronized voice, music and effects.",
+    "path": "skills/video-editing/sound-design/SKILL.md"
+  },
+  {
+    "name": "render-output",
+    "description": "Render and encode video using detected tools and verify actual output.",
+    "path": "skills/video-editing/render-output/SKILL.md"
+  },
+  {
+    "name": "quality-review",
+    "description": "Inspect rendered output for caption, layout, pacing and continuity defects.",
+    "path": "skills/video-editing/quality-review/SKILL.md"
+  },
+  {
+    "name": "platform-export",
+    "description": "Choose export dimensions, codecs and safe regions for target platforms.",
+    "path": "skills/video-editing/platform-export/SKILL.md"
+  },
+  {
+    "name": "ai-business-opportunity-discovery",
+    "description": "Discover and rank AI business opportunities from user constraints and evidence.",
+    "path": "skills/income-architect/ai-business-opportunity-discovery/SKILL.md"
+  },
+  {
+    "name": "ai-micro-saas-validation",
+    "description": "Validate an AI Micro-SaaS problem, buyer, substitutes and willingness to pay.",
+    "path": "skills/income-architect/ai-micro-saas-validation/SKILL.md"
+  },
+  {
+    "name": "ai-micro-saas-mvp-planning",
+    "description": "Define a minimal AI Micro-SaaS MVP, architecture, risks and validation boundary.",
+    "path": "skills/income-architect/ai-micro-saas-mvp-planning/SKILL.md"
+  },
+  {
+    "name": "ai-micro-saas-pricing-strategy",
+    "description": "Design AI SaaS pricing from buyer value, usage cost and uncertainty.",
+    "path": "skills/income-architect/ai-micro-saas-pricing-strategy/SKILL.md"
+  },
+  {
+    "name": "ai-automation-agency-builder",
+    "description": "Build an AI automation service around bounded workflows and paid outcomes.",
+    "path": "skills/income-architect/ai-automation-agency-builder/SKILL.md"
+  },
+  {
+    "name": "ai-workflow-design",
+    "description": "Design reliable AI-assisted workflows with integrations, exceptions and human approvals.",
+    "path": "skills/income-architect/ai-workflow-design/SKILL.md"
+  },
+  {
+    "name": "ai-automation-client-discovery",
+    "description": "Find qualified automation prospects and define their measurable workflow pain.",
+    "path": "skills/income-architect/ai-automation-client-discovery/SKILL.md"
+  },
+  {
+    "name": "ai-automation-service-pricing",
+    "description": "Price automation implementation and maintenance using scope, risk and effort.",
+    "path": "skills/income-architect/ai-automation-service-pricing/SKILL.md"
+  },
+  {
+    "name": "ai-content-agency-builder",
+    "description": "Build an AI-assisted content agency that sells edited, useful deliverables.",
+    "path": "skills/income-architect/ai-content-agency-builder/SKILL.md"
+  },
+  {
+    "name": "ai-content-service-packaging",
+    "description": "Package an AI content service with scope, deliverables, revision and rights terms.",
+    "path": "skills/income-architect/ai-content-service-packaging/SKILL.md"
+  },
+  {
+    "name": "ai-content-quality-control",
+    "description": "Review AI-assisted content for accuracy, originality, claims, rights and audience fit.",
+    "path": "skills/income-architect/ai-content-quality-control/SKILL.md"
+  },
+  {
+    "name": "ai-education-business-builder",
+    "description": "Build an AI training offer around a specific learner need and measurable outcome.",
+    "path": "skills/income-architect/ai-education-business-builder/SKILL.md"
+  },
+  {
+    "name": "ai-training-curriculum-designer",
+    "description": "Design a practical AI training curriculum with exercises and assessments.",
+    "path": "skills/income-architect/ai-training-curriculum-designer/SKILL.md"
+  },
+  {
+    "name": "ai-workshop-business-planner",
+    "description": "Plan an AI workshop offer, format, demand test, price and delivery.",
+    "path": "skills/income-architect/ai-workshop-business-planner/SKILL.md"
+  },
+  {
+    "name": "ai-data-service-builder",
+    "description": "Build a bounded AI or statistical data service for a defined customer problem.",
+    "path": "skills/income-architect/ai-data-service-builder/SKILL.md"
+  },
+  {
+    "name": "ai-data-dashboard-planner",
+    "description": "Plan a dashboard that reconciles source data and presents decision-ready outputs.",
+    "path": "skills/income-architect/ai-data-dashboard-planner/SKILL.md"
+  },
+  {
+    "name": "ai-data-analysis-service",
+    "description": "Package a data analysis service using appropriate statistical or AI methods.",
+    "path": "skills/income-architect/ai-data-analysis-service/SKILL.md"
+  },
+  {
+    "name": "ai-business-idea-comparison",
+    "description": "Compare AI business ideas using a 20-factor evidence-based scorecard.",
+    "path": "skills/income-architect/ai-business-idea-comparison/SKILL.md"
+  },
+  {
+    "name": "ai-business-mvp-validation",
+    "description": "Validate an AI business MVP using a bounded paid or committed customer test.",
+    "path": "skills/income-architect/ai-business-mvp-validation/SKILL.md"
+  },
+  {
+    "name": "ai-business-client-acquisition",
+    "description": "Plan permission-aware acquisition for an AI service or product.",
+    "path": "skills/income-architect/ai-business-client-acquisition/SKILL.md"
+  },
+  {
+    "name": "ai-business-financial-modeling",
+    "description": "Model AI business revenue, costs, margin and break-even without guaranteed projections.",
+    "path": "skills/income-architect/ai-business-financial-modeling/SKILL.md"
+  },
+  {
+    "name": "ai-business-competitor-analysis",
+    "description": "Compare AI and conventional substitutes by workflow, quality, price and evidence.",
+    "path": "skills/income-architect/ai-business-competitor-analysis/SKILL.md"
+  },
+  {
+    "name": "ai-business-risk-assessment",
+    "description": "Assess AI business privacy, security, legal, operational and market risks.",
+    "path": "skills/income-architect/ai-business-risk-assessment/SKILL.md"
+  },
+  {
+    "name": "ai-service-delivery-workflow",
+    "description": "Define consistent AI service delivery from intake through approval and handoff.",
+    "path": "skills/income-architect/ai-service-delivery-workflow/SKILL.md"
+  },
+  {
+    "name": "ai-recurring-revenue-model",
+    "description": "Design recurring AI revenue from buyer value, renewal and operating burden.",
+    "path": "skills/income-architect/ai-recurring-revenue-model/SKILL.md"
   }
 ]

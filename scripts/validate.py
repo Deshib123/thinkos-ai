@@ -7,7 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 errors, count = [], 0
 
-skill_paths = sorted((ROOT / "skills").glob("*/SKILL.md"))
+skill_paths = sorted((ROOT / "skills").glob("**/SKILL.md"))
 for path in skill_paths:
     count += 1
     text = path.read_text(encoding="utf-8")
@@ -76,9 +76,10 @@ if example_path.exists():
     except json.JSONDecodeError as exc:
         errors.append(f"{example_path}: invalid JSON ({exc})")
 
-for agent in ["shark","architect","creator","strategist","challenger","guardian","sentinel"]:
+for agent in ["shark","architect","creator","strategist","challenger","guardian","sentinel","income-architect"]:
     agent_dir = ROOT / "agents" / agent
-    prompt_path = agent_dir / "PROMPT.md"
+    prompt_name = "AGENT.md" if agent == "income-architect" else "PROMPT.md"
+    prompt_path = agent_dir / prompt_name
     yaml_path = agent_dir / "agent.yaml"
     if not prompt_path.exists():
         errors.append(f"missing agent prompt: {agent}")
@@ -101,7 +102,7 @@ for agent in ["shark","architect","creator","strategist","challenger","guardian"
     if metadata.get("prompt") and not (agent_dir / metadata["prompt"]).is_file():
         errors.append(f"{yaml_path}: missing prompt target {metadata['prompt']}")
 
-print(f"Validated {count} skills, 7 agent prompts, catalog, schemas and examples.")
+print(f"Validated {count} skills, 8 agent prompts, catalog, schemas and examples.")
 if errors:
     print("\n".join("ERROR: " + e for e in errors))
     sys.exit(1)

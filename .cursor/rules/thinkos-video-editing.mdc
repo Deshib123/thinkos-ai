@@ -1,0 +1,8 @@
+---
+description: Portable THINKOS video-editing skill discovery
+alwaysApply: false
+---
+For substantial video-editing requests, discover `skills/video-editing/<skill>/SKILL.md`.
+Activate `video-director`, then select only relevant scene, transcript, caption, typography, graphics, color, audio, export and quality skills.
+Run `python scripts/video-capabilities.py` before choosing tools. Use still checkpoints and verify the actual output file.
+Do not claim platform compatibility or successful rendering unless verified in this environment.

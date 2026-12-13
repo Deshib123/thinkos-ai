@@ -47,6 +47,16 @@ Skills are focused, reusable procedures. They are not standalone models and do n
 | `youtube-channel-launch-and-shorts` | `CREATOR` | Channel setup, audience strategy and original short-form production |
 | `youtube-monetization-and-adsense` | `GUARDIAN` | Current platform eligibility, originality, payments and policy verification |
 | `youtube-thumbnail-and-visual-storytelling` | `CREATOR` | Thumbnail concept, hierarchy, composition and story clarity |
+| `income-opportunity-discovery` | `INCOME ARCHITECT` | Eligibility-aware income opportunity discovery and shortlisting |
+| `income-opportunity-intelligence-engine` | `INCOME ARCHITECT` | Full opportunity discovery, verification, evaluation and execution |
+| `first-customer-acquisition` | `INCOME ARCHITECT` | Permission-aware first-customer planning |
+| `side-business-cost-calculator` | `INCOME ARCHITECT` | Startup cost, margin and break-even modeling |
+| `ai-business-opportunity-discovery` | `INCOME ARCHITECT` | Discovers and ranks evidence-backed AI business categories |
+| `ai-micro-saas-validation` | `INCOME ARCHITECT` | Validates AI SaaS demand and willingness to pay |
+| `ai-automation-agency-builder` | `INCOME ARCHITECT` | Packages bounded AI workflow services |
+| `ai-content-agency-builder` | `INCOME ARCHITECT` | Builds human-edited AI content services |
+| `ai-education-business-builder` | `INCOME ARCHITECT` | Builds responsible AI training offers |
+| `ai-data-service-builder` | `INCOME ARCHITECT` | Builds validated AI and statistical data services |
 
 ## Skill authoring standard
 Every skill should have valid YAML frontmatter (`name`, `description`, license and metadata), clear activation criteria, scope, intake, ordered workflow, evidence rules, output expectations, safety/limitations and a completion checklist. Keep the main file focused; move long references into adjacent files and link them from `SKILL.md`. Keep skill names and folder names identical.

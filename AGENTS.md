@@ -9,3 +9,9 @@
 - Keep platform-specific paths and commands in `platforms/`; never assume one platform's mechanism works on another.
 - Never store API keys, passwords, personal identity documents or payment secrets in the repository.
 - Run `python scripts/validate.py` and `python -m unittest discover -s tests` after changes.
+
+## Video editing
+For substantial video-editing requests, discover the canonical skills under `skills/video-editing/<skill>/SKILL.md`.
+Activate `video-director` and select only relevant skills. Read `references/`, `scripts/`, `assets/` or `examples/` from the selected skill when needed.
+Run `python scripts/video-capabilities.py` before choosing FFmpeg, Node, Remotion, Playwright or Adobe tools.
+Show the edit plan, produce still checkpoints, render only with a verified toolchain, inspect actual output and report limitations.
