@@ -103,3 +103,22 @@ jobs:
       scan-mode: auto
       llm: false
       report-base-url: https://deshib123.github.io/thinkos-ai/
+  publish-dispatched-scan:
+    if: ${{ always() && github.event_name == 'workflow_dispatch' }}
+    needs:
+    - scan-coverage
+    - skills
+    - pull-request-skills
+    - income-architect-skills
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+    - name: Dispatch the report publisher for this scan
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        printf '%s' "{\"ref\":\"main\",\"inputs\":{\"run-id\":\"${GITHUB_RUN_ID}\",\"run-attempt\":\"${GITHUB_RUN_ATTEMPT}\"}}" |
+          gh api --method POST \
+          "repos/${GITHUB_REPOSITORY}/actions/workflows/publish-skill-reports.yml/dispatches" \
+          --input -

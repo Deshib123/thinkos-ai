@@ -30,6 +30,6 @@ jobs:
       run-attempt: ${{ format('{0}', github.event.workflow_run.run_attempt || inputs.run-attempt) }}
       report-base-url: https://deshib123.github.io/thinkos-ai/
       trusted-evaluator-shas: 108fab86c5c0a8e1548289c036f0977a8c934bf3
-      trusted-caller-blobs: eac27931755167733ef3bb887d1d2769a4c38877
+      trusted-caller-blobs: c305187e328b56105fd0c3746a5bb390511a1455
       tools-ref: 108fab86c5c0a8e1548289c036f0977a8c934bf3
       tools-repository: NVIDIA/SkillEvaluator

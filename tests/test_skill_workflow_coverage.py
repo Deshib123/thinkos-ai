@@ -92,6 +92,26 @@ class SkillWorkflowCoverageTests(unittest.TestCase):
         self.assertIn("paths: skills", pull_request_job.group("job"))
         self.assertIn("scan-mode: auto", pull_request_job.group("job"))
 
+    def test_workflow_dispatch_scans_dispatch_the_report_publisher(self):
+        primary_text = PRIMARY_WORKFLOW.read_text(encoding="utf-8")
+        publisher_job = re.search(
+            r"(?ms)^  publish-dispatched-scan:\n(?P<job>.*?)(?=^  [a-z0-9-]+:|\Z)",
+            primary_text,
+        )
+        self.assertIsNotNone(publisher_job)
+        job = publisher_job.group("job")
+        self.assertIn("github.event_name == 'workflow_dispatch'", job)
+        self.assertIn("actions: write", job)
+        self.assertIn("needs:", job)
+        self.assertIn("skills", job)
+        self.assertIn("income-architect-skills", job)
+        self.assertIn("GITHUB_RUN_ID", job)
+        self.assertIn("GITHUB_RUN_ATTEMPT", job)
+        self.assertIn(
+            "actions/workflows/publish-skill-reports.yml/dispatches",
+            job,
+        )
+
     def test_report_publisher_trusts_only_the_supported_scan_workflow_blob(self):
         publisher = PUBLISH_WORKFLOW.read_text(encoding="utf-8")
         blob = subprocess.check_output(
