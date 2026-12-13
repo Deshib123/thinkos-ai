@@ -4,10 +4,15 @@ description: Create Devin Jatho-style animated captions and motion graphics for 
 ---
 # Motion Captions
 
-You direct the edit by writing `scene.json`; `scripts/render.py` draws it deterministically. Paths below are relative to this skill folder.
+You direct the edit by creating a scene configuration; `scripts/render.py` renders it deterministically. Scene files are generated per project, not bundled. For the schema and worked examples, see `references/scene-schema.md` and `examples/`.
+Paths below are relative to this skill folder.
 
 Detect Python, FFmpeg, Playwright and optional tooling before setup. Setup is host-dependent:
 `python -m pip install playwright` and `python -m playwright install chromium`, plus FFmpeg.
+
+## Tool scope
+The scripts require shell access to Python, FFmpeg and Playwright; the optional matte step also needs `rembg`.
+They read user-selected media, scene files and optional font files, and write requested frames, mattes and renders. Host permissions govern access; this skill does not grant or enforce them.
 
 ## Workflow
 1. **Inspect** the video: `ffprobe`, then a contact sheet (`ffmpeg -i in.mp4 -vf "fps=2,scale=270:-1,tile=6x5" sheet%d.jpg`) and look at it: face position, free space, lighting. If captions are already burned in, ask for the clean source.
@@ -16,7 +21,7 @@ Detect Python, FFmpeg, Playwright and optional tooling before setup. Setup is ho
 4. **Write scene.json** (schema in `references/scene-schema.md`, copy from `examples/`).
 5. Only if text must sit behind the head: `python scripts/matte.py in.mp4 mattes/`.
 6. **Check stills** at every beat: `python scripts/render.py scene.json --video in.mp4 --still 2.4 -o s.png`. Look at them. Fix text over eyes or mouth, clipped words, weak contrast.
-7. **Render**: `python scripts/render.py scene.json --video in.mp4 [--matte mattes] -o out.mp4`
+7. **Render**: `python scripts/render.py scene.json --video in.mp4 [--matte mattes] -o out.mp4`. For offline renders, add `--offline --script-font FONT_PATH` with a licensed local Caveat Brush font file; font binaries are intentionally not bundled.
 
 ## Direction rules
 - 1 to 4 words per caption, at most 3 lines. Each word appears at its spoken timestamp.

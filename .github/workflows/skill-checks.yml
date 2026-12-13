@@ -5,7 +5,16 @@ name: Skill checks
   push:
     branches:
     - main
-  workflow_dispatch: null
+  workflow_dispatch:
+    inputs:
+      scan-batch:
+        description: Skill batch to scan
+        required: true
+        type: choice
+        default: main
+        options:
+        - main
+        - income-architect
 permissions:
   contents: read
   id-token: write
@@ -20,11 +29,11 @@ jobs:
     - name: Verify all skill roots are scanned exactly once
       run: python3 -m unittest discover -s tests -p test_skill_workflow_coverage.py -v
   skills:
+    if: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs['scan-batch'] != 'income-architect') }}
     uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-skills.yml@108fab86c5c0a8e1548289c036f0977a8c934bf3
     with:
       image: ghcr.io/nvidia/skillevaluator-tier1@sha256:8dc128ce8c6b1159115ad11ff6144253ab538227ce4f904c54a00c4bce15dc13
-      # SkillEvaluator limits each CI run to 100 skills. Income Architect is
-      # scanned by its own workflow; these roots cover all other skill folders.
+      # Default-branch scans stay split to remain under the 100-skill report limit.
       paths: |
         skills/action-earn
         skills/brand-builder
@@ -69,6 +78,27 @@ jobs:
         skills/youtube-channel-launch-and-shorts
         skills/youtube-monetization-and-adsense
         skills/youtube-thumbnail-and-visual-storytelling
+      min-score: 70
+      scan-mode: auto
+      llm: false
+      report-base-url: https://deshib123.github.io/thinkos-ai/
+  pull-request-skills:
+    if: ${{ github.event_name == 'pull_request' }}
+    uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-skills.yml@108fab86c5c0a8e1548289c036f0977a8c934bf3
+    with:
+      image: ghcr.io/nvidia/skillevaluator-tier1@sha256:8dc128ce8c6b1159115ad11ff6144253ab538227ce4f904c54a00c4bce15dc13
+      # One publisher-compatible report includes changed skills from both batches.
+      paths: skills
+      min-score: 70
+      scan-mode: auto
+      llm: false
+      report-base-url: https://deshib123.github.io/thinkos-ai/
+  income-architect-skills:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs['scan-batch'] == 'income-architect' }}
+    uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-skills.yml@108fab86c5c0a8e1548289c036f0977a8c934bf3
+    with:
+      image: ghcr.io/nvidia/skillevaluator-tier1@sha256:8dc128ce8c6b1159115ad11ff6144253ab538227ce4f904c54a00c4bce15dc13
+      paths: skills/income-architect
       min-score: 70
       scan-mode: auto
       llm: false
